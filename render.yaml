@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: goldenpi-faq-rag
+    runtime: python
+    plan: standard
+    buildCommand: pip install -r backend/requirements.txt
+    startCommand: uvicorn backend.src.api.main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: PYTHONPATH
+        value: /opt/render/project/src
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: OPENAI_MODEL
+        value: gpt-4o-mini
+      - key: OPENAI_EMBEDDING_MODEL
+        value: text-embedding-3-small
+      - key: MCP_SERVER_URL
+        value: https://goldenpi-mcp.onrender.com/sse
+      - key: SESSION_TTL_SECONDS
+        value: "3600"
+      - key: CORS_ORIGINS
+        value: '*'

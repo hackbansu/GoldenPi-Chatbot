@@ -1,0 +1,1809 @@
+[
+    {
+        "topic": "About GoldenPi",
+        "t_slug": "about-goldenPi",
+        "qna": [
+            {
+                "question": "What is GoldenPi?",
+                "q_slug": "what-is-GoldenPi",
+                "meta_tags": "Bonds & debentures, fixed income investments",
+                "meta_desc": "",
+                "answer": "As a SEBI-registered debt broker & OBPP (Online Bond Providing Platform), trust and transparency are at the heart of what we do. <br><br>With a family of over 900k+ registered users, GoldenPi is one of the intuitive online platforms that lets anyone explore and invest in fixed income securities such as bonds and debentures, NCD IPOs and Corporate Fixed Deposits etc. with just a few clicks. <br><br>Our goal is to bring fixed returns to your portfolio, with options that cater to diverse financial goals and preferences.<br><br>We believe in simplification of complexities, hence the investment process on our platform is super user-friendly, making it easier for you to select the right products that align with your financial goals. Whether it's the stability of government bonds or the attractive yields of corporate NCDs, GoldenPi caters to a wide spectrum of investment needs, ensuring that every investor can find a product that suits their risk appetite and return expectations."
+            },
+            {
+                "question": "Why is it important to deposit in fixed-income assets in 2026?",
+                "q_slug": "why-is-it-important-to-deposit-in-fixed-income-assets",
+                "meta_tags": "Bonds & debentures, fixed income investments",
+                "meta_desc": "",
+                "answer": "Fixed-income assets are generally categorized as lower-risk financial instruments. They are often chosen by investors seeking relative stability, predictable cash flows, and portfolio diversification."
+            },
+            {
+                "question": "Why should I invest in Bonds and Debentures?",
+                "q_slug": "why-should-i-invest-in-bonds-and-debentures",
+                "meta_tags": "Bonds & debentures, fixed income investments",
+                "meta_desc": "",
+                "answer": "Bonds and Fixed Deposits are both considered relatively low-risk investment options. However, bonds may offer certain advantages:<br><ul><li>Potentially higher returns – Depending on the issuer and credit rating, some bonds may offer better coupon rates than traditional Fixed Deposits.</li><li>Tradability and liquidity – Listed bonds can be bought and sold on stock exchanges, which may provide greater liquidity compared to FDs, which are generally locked in until maturity.</li><li>Tax benefits on specific bonds – Certain notified bonds, such as those under Section 54EC (e.g., NHAI, REC, PFC, IRFC), allow exemption from capital gains tax under specific conditions.</li></ul>However, interest earned on most bonds is taxable unless the bond is specifically notified as tax-free."
+            },
+            {
+                "question": "How do I start investing in fixed income securities on GoldenPi?",
+                "q_slug": "how-do-i-start-investing-in-fixed-income-securities-on-goldenPi",
+                "meta_tags": "Bonds & debentures, fixed income investments",
+                "meta_desc": "",
+                "answer": "Investing in bonds with GoldenPi is simple, seamless, and entirely online—here’s a step-by-step guide to get started:<br><br>Step 1: Start the process with KYC (Know Your Customer), to verify your identity.<br>Step 2: GoldenPi processes all the documents required for the investment, ensuring a smooth and hassle-free experience for you.<br>Step 3: Once the KYC is completed, you can choose the Bond you wish to invest in.<br>Step 4: Complete the Purchase Online<ul><li>Select the bond and specify the number of units you want to purchase.</li><li>Make the payment online using Razorpay via net banking or UPI.</li></ul>Note: In case your bank is not supported, we will create a virtual account and you can transfer the funds to the same account for your purchase.<br>Step 5: Once your order is confirmed, a deal sheet is generated and shared with you on your registered email ID.<br>Step 6: Settlement and Credit to Demat Account<br>The settlement cycle is T+1, meaning:<ul><li>Payment is made on T-day (Transaction Day).</li><li>The bond is credited to your Demat account on T+1 (the next business day).</li></ul><br>You can track your investments through your GoldenPi profile. For any queries, you can reach out to your dedicated Relationship Manager (RM). GoldenPi ensures a seamless and efficient process for all your bond investments.<br><br>Note: For investing in NDC IPO, completing your KYC is not mandatory."
+            },
+            {
+                "question": "What is GoldenPi's role in Bond Investment?",
+                "q_slug": "what-is-GoldenPi's-role-in-bond-investment",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "GoldenPi’s mission is to simplify and democratize bond investing for individual investors across India.<br>As a SEBI-registered online bond broker, our platform aggregates a wide range of bonds and debentures — across different issuers, sectors, and credit ratings — and lists them along with their current market prices and relevant details.<br>We help investors:<br><ul><li>Explore and compare bonds based on coupon rates, maturity, ratings, and issuer profile</li><li>Seamlessly execute transactions online</li><li>Get end-to-end support, from opening a Demat account to settlement and transfer of units</li></ul>While we provide information and access, GoldenPi does not provide investment advice.Investors are encouraged to make informed decisions based on their risk profile."
+            },
+            {
+                "question": "What is GoldenPi's relationship with Zerodha?",
+                "q_slug": "what-is-goldenPi's-relationship-with-Zerodha",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "Zerodha has invested in GoldenPi via its VC arm, RainMatter. Zerodha and GoldenPi are strategic business partners. For more details, read this <a href='https://tech.economictimes.indiatimes.com/news/startups/goldenpi-raises-rs-3-5-crore-funding-from-zerodha-backed-rainmatter-capital/76445062#:~:text=GoldenPi%20raises%20Rs%203.5%20crore%20funding%20from%20Zerodha%2Dbacked%20Rainmatter%20Capital,-GoldenPi%20is%20looking&text=GoldenPi%2C%20an%20online%20aggregator%20of,Zerodha%20to%20incubate%20fintech%20ideas.' target='_blank'>article</a>."
+            },
+            {
+                "question": "What are the unique features of GoldenPi? Why should I consider buying Bonds from GoldenPi?",
+                "q_slug": "what-are-the-unique-features-of-GoldenPi",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "GoldenPi is one of India’s most trusted online platforms to invest in fixed income securities. Over ₹4000 Crores worth of Bonds is listed with real-time prices daily on our platform for investments.<br><br> Here are a few unique features of the GoldenPi system :<br><br> <ul><li>GoldenPi has the most extensive collection of bonds and debentures on its platform. So customers get access to most of the bonds available in the Bond market at any given time.</li><br><li>Most of the large Bond Institutions in India are enlisted on our site as our suppliers with us. This enables our system to zero in on the best price(lowest) for a Bond in the secondary market. Well, most of the time!</li><br><li>GoldenPi takes care of the entire bond investment process starting from KYC processing until bond units get transferred to the customer's Demat account.</li></ul>"
+            },
+            {
+                "question": "How safe is my data with GoldenPi?",
+                "q_slug": "how-safe-is-my-data-with-GoldenPi",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "We take data security very seriously at GoldenPi. The personal information you provide is <b>only shared with the approved KYC registration agency and the bond institutions with whom you invest.</b> We employ bank-grade security and encryption on our website. For more details , you might want to go through our <a href='/privacy-policy'>privacy policy</a>."
+            },
+            {
+                "question": "How safe is my investment through GoldenPi?",
+                "q_slug": "how-safe-is-my-investment-through-GoldenPi",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "GoldenPi is a SEBI-registered online bond broker, ensuring that all transactions comply with SEBI regulations and investor protection guidelines. We've partnered with some of India's largest bond houses and institutions, giving us access to a wide range of bonds. At GoldenPi, we strive to offer high-quality bonds with strong credit ratings (AAA to A) to help ensure a higher level of safety for your investments. Being regulated by SEBI, we follow strict compliance, transparency, and due diligence standards, so you can invest with confidence knowing your interests are protected."
+            },
+            {
+                "question": "What happens to my investment if GoldenPi shuts down?",
+                "q_slug": "what-happens-to-my-investment-if-GoldenPi-shuts-down",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "Rest assured that your investment is safe. GoldenPi is only an enabler of transactions in bonds. Even in the unlikely case of us shutting down in the future due to some unforeseen circumstances, <b>your investments will remain intact. You will continue to hold your Bond units in your Demat account and receive the Bonds’ regular interest payouts into your Bank Account</b>. On maturity, the Bond’s face value will be credited to your bank account, as well."
+            },
+            {
+                "question": "How much does GoldenPi charge for its services?",
+                "q_slug": "how-much-does-GoldenPi-charge-for-its-services",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "As of now, GoldenPi <b>doesn't charge</b> the customers for any transaction."
+            },
+            {
+                "question": "Are all the data on the GoldenPi platform authentic and accurate?",
+                "q_slug": "are-all-the data-on-the-GoldenPi-platform-authentic-and-accurate",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "We always try our best to provide updated details on the Bonds displayed on our platform. Nevertheless, GoldenPi (or its teams or associates of GoldenPi) may not always have accurate and authentic information."
+            }
+        ]
+    },
+    {
+        "topic": "Bonds and NCDs",
+        "t_slug": "bonds-and-ncs",
+        "qna": [
+            {
+                "question": "Why should I invest in the Fixed Income Market (Bonds and Debentures)?",
+                "q_slug": "why-should-i-invest-in-the-fixed-income-market",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "Bonds’ fixed income market can provide investors <b>returns as high as 9 – 10%</b> per annum or more. Investments in Bonds and Debentures are more rewarding and <b>reliable mode of growing your money</b> than the existing options of fixed deposits and mutual funds. Moreover, you get the additional benefits of <b>minimum to low risk (for AAA to A Bonds), capital growth, earning a regular income, tax-free income, and tax-saving options</b> available in this investment segment. <br><br> With GoldenPi's easy investment platform, we give you access to bonds that were earlier available only to large corporations, Family Offices, or HNIs."
+            },
+            {
+                "question": "What are Corporate bonds and debentures?",
+                "q_slug": "what-are-bonds-and-debentures",
+                "meta_tags": "bonds and debentures",
+                "meta_desc": "Bonds and debentures are debt investment instruments with a Fixed Rate of Return and Fixed Maturity Period.",
+                "answer": "Bonds and debentures are debt investment instruments with a <b>Fixed Rate of Return and Fixed Maturity Period</b>. While Bonds are securities that are mostly issued by the government, debentures are always issued by corporations.<br><br> Bonds and Debentures are issued by these entities to raise money from investors as loans used to fulfill business objectives like entering new markets, starting a new project, or scaling existing businesses. For every bond/debenture issue, fixed interest payments (Coupons) are made regularly on pre-specified dates. The principal loan amount(face value per unit of Bond/ Debenture) is paid back on the pre-specified maturity date."
+            },
+            {
+                "question": "Why should I invest in corporate bonds in 2026?",
+                "q_slug": "why-should-i-invest-in-corporate-bonds",
+                "meta_tags": "invest in corporate bonds",
+                "meta_desc": "Corporate bonds typically offer interest payouts, tradability on exchanges, and accessibility through regulated platforms. They also fall under different tax treatments depending on tenure and investor profile. Risk levels vary by issuer rating.",
+                "answer": "Corporate bonds typically offer interest payouts, tradability on exchanges, and accessibility through regulated platforms. They also fall under different tax treatments depending on tenure and investor profile. Risk levels vary by issuer rating."
+            },
+            {
+                "question": "What are the different types of Bonds?",
+                "q_slug": "what-are-the-different-types-of-bonds",
+                "meta_tags": "types of Bonds",
+                "meta_desc": "Types of Bonds: Government bonds, State Bonds, Municipal Bonds, Public Sector Bonds, Corporate Bonds, Taxable Bonds, andTax-Free Bonds",
+                "answer": "Here is the list of different types of Bonds available.<br><br> <ul> <li><b>Government bonds:</b> Government bonds are issued by the Central Government. They are also known as Government Securities or ‘'GSecs’.’ These Bonds carry the highest level of safety guaranteed by the Central Government and hence do not carry any credit rating.</li><br> <li><b>State Bonds:</b> The various States issues state Bonds in India. The States raise money via this Bond route regularly. These Bonds are called ‘State Development Loans’ or SDLs. Like GSecs, they are also perceived to be of the highest safety level and hence do not carry any credit rating.</li><br> <li><b>Municipal Bonds:</b>Municipal Bonds are issued by local or state-level government agencies to fund development activities like city development, urban transportation, healthcare infrastructure, etc. These Bonds are popularly called as ‘Muni Bonds.’</li><br> <li><b>Public Sector Bonds:</b> Public Sector Bonds are issued by organizations where the government holds more than 50% ownership. Example: NHAI, REC, ONGC, etc.</li><br> <li><b>Corporate Bonds:</b>The large corporations and financial institutions issue these bonds to capitalize on their business operations. They are rated by various credit rating agencies based on the risk profile of the bonds.</li><br> <li><b>Taxable Bonds:</b> All Corporate Bonds fall into this category. The interest income earned from investments in these Bonds is taxed as per the investor’s income tax slab.</li><br> <li><b>Tax-Free Bonds:</b>The PSU units issue Tax-Free Bonds. The interest income earned from investment in these Bonds is 100% tax exempted.</li> </ul> Merely knowing the names of different bonds may not be sufficient to make investment decisions. Investors should see how these bonds are different from each other and which one can help you to meet your financial goals. <a href='blog/essentials/bond-introduction/the-different-types-of-bonds-that-you-can-invest-in'>Read this blog to know more about types of bonds</a>."
+            },
+            {
+                "question": "What are NCDs? Explain the difference between Bonds and NCDs.",
+                "q_slug": "what-are-ncds-explain-the-difference-between-bonds-and-ncds",
+                "meta_tags": "non convertible debentures, between Bonds and NCDs",
+                "meta_desc": "NCDs and Bonds are both debt instruments that return fixed income to the investor. The few differences between NCDs and Bonds are listed here.",
+                "answer": "NCD stands for Non-Convertible Debentures. NCDs are debt instruments that provide fixed returns. NCDs are issued by Corporates to raise capital.<br><br> NCDs and Bonds are both debt instruments that return fixed income to the investor. The few differences between NCDs and Bonds are listed below.<br><br> <ul> <li>NCDs are issued by Corporates, whereas Bonds are issued by Government entities.</li><br> <li>In most cases, NCDs offer a higher interest rate than Bonds and are secured while NCDs can be secured or unsecured.</li><br> <li>Bonds are considered senior debt securities; hence during liquidation, bondholders are paid first and then debenture holders.</li> </ul>"
+            },
+            {
+                "question": "Can there be any risk in Bond Investment?",
+                "q_slug": "can-there-be-any-risk-in-bond-investment",
+                "meta_tags": "risk in Bond Investment",
+                "meta_desc": "Considering the Risk Pyramid, Bonds fall into the category of low-risk securities just like Fixed Deposits. There are a couple of risks involved. ",
+                "answer": "Considering the Risk Pyramid, Bonds fall into the category of low-risk securities just like Fixed Deposits. <a href='blog/investment-guide/advanced/bond-investments-are-a-halo-of-safety-or-not'>There are a couple of risks involved</a>.<br><br> <ul> <li>Default risk: The loss that an investor faces when issuer defaults(fail to return principal amount or Interest payments or both)</li><br> <li>Liquidity risk: This loss comes into picture only when an investor wants to sell bonds before maturity. This loss is incurred by the investor when he/she finds no buyer for their bonds and hence sells them at a discount.</li><br> <li>Interest-rate Risk: If interest rates increase, the price of the Bond decreases. At this time, the investor wants to sell the bonds he/she has to sell at a discount price. However, the flip side is that, if the interest rates in the economy decrease, bonds’ selling price will increase. At such a time, an investor can make capital gains by selling his bonds at a premium to his buy price.</li> </ul>"
+            },
+            {
+                "question": "Why should I invest in Bonds?",
+                "q_slug": "why-should-i-invest-in-bonds",
+                "meta_tags": "Advantages of investing bonds, advantages of investing in fixed income instruments",
+                "meta_desc": "Bonds provide a fixed return; they are unaffected by the market fluctuations; higher returns than FDs; risk in Bonds is lower than that of Debt Mutual Funds.",
+                "answer": "Bonds can be an attractive investment option for investors seeking stable income and portfolio diversification.<br><br>Here are a few potential benefits:<br><ul><li>Most bonds offer fixed coupon payouts at regular intervals.</li><li>Depending on the issuer and credit rating, certain bonds may offer higher yields compared to traditional savings instruments like Fixed Deposits.</li><li>Bonds can help balance your portfolio by adding relatively stable income-generating instruments.</li><li>Bonds are available across different credit ratings, from AAA-rated (relatively safer) to lower-rated high-yield bonds, allowing investors to choose based on their risk appetite</li></ul>"
+            },
+            {
+                "question": "Is there a lock-in period for Bond? Can I withdraw my money invested in bonds anytime before maturity?",
+                "q_slug": "is-there-a-lock-in-period-for-bond-can-i-withdraw-my-money-invested-in-bonds-anytime-before-maturity",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "Not all bonds are the same when it comes to lock-in periods and liquidity:<ul><li>Many listed bonds can be sold on the secondary market before maturity, subject to market demand and availability of buyers.</li><li>Certain bonds, such as Section 54EC Capital Gains Bonds and some structured debentures, have a mandatory lock-in period and cannot be sold before maturity.</li><li>Many bonds listed on our platform can be traded in the secondary market, offering investors an opportunity to exit before maturity.We recommend reviewing the tradability and lock-in terms of each bond since liquidity and pricing may vary based on market demand.</li></ul>"
+            },
+            {
+                "question": "How can I sell bonds before the maturity date?",
+                "q_slug": "how-can-i-sell-bonds-before-the-maturity-date",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "If you want to sell Bonds before maturity, you can put them up for sale on BSE/NSE. Alternatively, you can reach out to GoldenPi. GoldenPi team will help you to sell your bonds."
+            },
+            {
+                "question": "Comparison with Fixed income instruments - Bonds vs. PPF vs. FDs vs. ETF.",
+                "q_slug": "comparison-with-fixed-income-instruments-bonds-vs-ppf-vs-fds-vs-etf.",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "Here are a few Fixed Income Instruments.<br> <b>Bonds:</b> They are pure fixed-income investment options. They come with a fixed annual return and fixed maturity period.<br><br> <b>Public Provident Fund:</b> PPF is a saving scheme offered by the Central Government.<br><br> <b>Fixed Deposits:</b>These instruments are offered by banks and non-banking financial organizations that return fixed interests.<br><br> <b>Exchange-Traded Funds:</b> ETFs consist of a set of underlying securities and manage market fluctuation. They have passively managed funds and have low volatility.<br><br> All fixed income instruments fall into the category of low-risk instruments. ETFs have no maturity and have low volatility. The maximum amount that can be invested in PPF is 1.5 lakhs. FDs are not tradable.<br> <b>Whereas Bonds have fixed maturity, there is no limit on investment amount and are tradable</b>. "
+            },
+            {
+                "question": "Why should I choose bonds over fixed deposits?",
+                "q_slug": "Why-should-I-choose-bonds-over-fixed-deposits",
+                "meta_tags": "bonds vs FDs ",
+                "meta_desc": "Bonds and FDs are both low-risk securities. Still, you should choose Bonds over Fixed Deposits. Here are the reasons.",
+                "answer": "Both bonds and fixed deposits (FDs) are considered relatively safer investment options, but they differ in terms of returns, liquidity, and tax treatment.<br><br>Here are a few points to consider:<br><ul><li>Certain bonds may offer higher coupon rates than traditional FDs, depending on the issuer, credit rating, and tenure.</li><li>Many listed bonds can be traded in the secondary market, giving you an opportunity to exit before maturity.</li><li>While interest on most bonds is taxable (like FDs), certain notified bonds such as Section 54EC Capital Gains Bonds and tax-free PSU bonds may offer specific tax benefits under prevailing income tax laws.</li></ul><br>Disclaimer: Bonds carry varying degrees of credit and market risk depending on the issuer and rating. Returns and liquidity are not guaranteed and may differ from traditional FDs. Investors are advised to assess their risk appetite and consult their financial or tax advisor before investing."
+            },
+            {
+                "question": "How do Bonds give higher returns than FDs? Is there any risk involved?",
+                "q_slug": "how-do-bonds-give-higher-returns-than-fds-is-there-any-risk-involved",
+                "meta_tags": "bonds vs FDs , How do Bonds give higher returns than FDs",
+                "meta_desc": "The banks have to reserve a portion of capital received via FDs; the entire capital can not be lent. Hence FD rates are lower than bond interest rates. ",
+                "answer": "FD rates are lower than bond interest rates. Banks have to maintain CRR(Cash Reserve Ratio) as per regulations laid down by the central bank. The banks have to reserve a portion of capital received via FDs; the entire capital can not be lent. This reserved capital can be utilized to supply closures (or pre-closures) in FD. Such constraints are not there on banks on the capital that is raised via bonds. <br><br> Also, only a fixed amount of funds can be raised by a particular Bond tranche’. So the interest to be paid on this fund amount remains fixed and quantifiable to the Bond issuer. Also, to elicit investor interest to invest in Bonds, the issuer keeps the Bond rates higher than Bank FD rates. For FDs, there is no limit to the amount of deposits that a bank can take. Being able to service high-interest rates on such ever-growing deposit rates is financially non-viable. Given these reasons, Bonds can offer better returns than Bank FDs.<br>Bonds can provide potentially better returns than FDs but come with varying levels of risk depending on the issuer and rating. Investors are advised to review the bond’s credit rating, issuer profile, and lock-in terms, and invest based on their risk appetite."
+            },
+            {
+                "question": "What are the differences between Bonds and Debt Mutual Fund?",
+                "q_slug": "what-are-the-differences-between-bonds-and-debt-mutual-fund",
+                "meta_tags": "Bonds vs Debt Mutual Fund",
+                "meta_desc": "Debt MFs are an indirect way of investing in Bonds. To know the differences between Bonds and Debt Mutual Fund click here. ",
+                "answer": "<b>Bonds are debt securities</b> issued by entities like corporates or government organizations for a predefined duration. <b> Debt Mutual Funds are Mutual Funds</b> that invest in debt securities such as Bonds, Debentures, Commercial Papers, and other Fixed Income Securities. Debt MFs are an indirect way of investing in Bonds. For fixed investment needs, it is always better to invest in Bonds than Debt MFs. Refer to the table below: it reads the <a href='blog/investment-guide/advanced/debt-mutual-funds-vs-bonds'>differences between Bonds and Debt Mutual Funds</a>.<br><br><div class='bonds-vs-mutual-funds'></div>"
+            }
+        ]
+    },
+    {
+        "topic": "Bond IPO via UPI 2.0",
+        "t_slug": "ipo-series-process",
+        "qna": [
+            {
+                "question": "How to find DP ID and Client ID?",
+                "q_slug": "how-to-find-dp-id-and-client-id",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "You can find your DP ID and Client ID in the profile section of your broking account.<br> <ul style='list-style-position: outside'> <li>If your DEMAT is with CDSL, both the DP ID and Client ID will be eight digits each.<br> Example: If 0577057744224422 is the Demat number/ID, then DP ID is 05770577 and Client ID 44224422.</li><br> <li>If your DEMAT is with NSDL - both DP ID and Client ID will be of 8 characters each where the starting characters are ‘IN,’ and the following characters will be numeric.<br> Example: If IN12345678912345 is the Demat number/ID, then DP ID is IN123456 and Client ID 78912345. </li> </ul> <br> Alternately, you will find your DP ID and Client ID in your E-CAS statements that are sent to your email id associated with your broking account."
+            },
+            {
+                "question": "Is it necessary to have a DP ID and Client ID to apply for IPOs in 2026?",
+                "q_slug": "is-it-necessary-to-have-a-dp-id-and-client-id-to-apply-for-ipos",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "Yes. When applying through ASBA or UPI, it is essential to accurately input your 16-digit demat account number (DP ID + Client ID)."
+            },
+            {
+                "question": "How to find UPI handles?",
+                "q_slug": "how-to-find-upi-handles",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "You can find the UPI handle in your profile present in the UPI app. For a few of the apps, here we have mentioned the steps to find the UPI handles. .<br><br> <b>BHIM App</b><br> <ul style='list-style-position: outside;'> <li>Open the BHIM App.</li> <li>From the bottom menu, select Profile.</li> <li>In your Profile, you can see the UPI ID along with a QR code.</li> </ul><br> <b>Google Pay App </b><br> <ul style='list-style-position: outside;'> <li>Open the Google Pay app.</li> <li>You can open your Profile page by tapping on the Profile Icon present in the top right corner.</li> <li>You can see Google Pay UPI ID.</li> </ul><br> <b>Paytm App</b><br> <ul style='list-style-position: outside;'> <li>Open the Paytm App</li> <li>Swipe from the left to open the menu.</li> <li>First, Select Profile, then select settings.</li> <li>If you tap on Saved Payment Details, you can view the UPI ID.</li> </ul>"
+            },
+            {
+                "question": "How to create a UPI handle if I don’t have one?",
+                "q_slug": "how-to-create-one-if-you-donot-have",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "You need to download the UPI app of your choice. Once you complete KYC on the app, the UPI handle will be generated.<br> <ol> <li>Download Google Pay App from Google Store or App Store.</li> <li>Enter your mobile number.</li> <li>Select your Bank from the list.</li> <li>Allow Google Pay to send verification SMS to your Bank.</li> <li>Provide UPI PIN and Debit card details.</li> <li>You can open your Profile page by tapping on the Profile Icon present in the top right corner.</li> </ol>"
+            },
+            {
+                "question": "How to accept UPI payment mandate?",
+                "q_slug": "how-to-accept-mandate",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "Once you submit your IPO application, your Bank will send you an SMS requesting approval of the payment via UPI. You can go to the respective UPI app and approve the payment. By approving the payment, you are accepting the mandate."
+            },
+            {
+                "question": "If my application gets rejected, when will my fund be released?",
+                "q_slug": "if-my-application-gets-rejected-when-will-my-fund-be-released",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "After you subscribe to an IPO, ASBA blocks the application amount in your bank account. In the case your IPO application gets rejected, the amount will be released within 1 or 2 working days."
+            },
+            {
+                "question": "Why was my application rejected?",
+                "q_slug": "why-was-my-application-rejected",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "There could be various reasons for the rejection of your IPO applications. A few of the probable causes are listed here. <br> <ul style='list-style-position: outside;'> <li>The applicant gives an invalid or incorrect DP ID / Client ID</li> <li>The PAN given in the IPO application is not matching with the PAN associated with the given Demat account.</li> <li>The given Demat account number is wrong.</li><li>The given Demat account is inactive.</li> <li>If the Demat account is not accessed for a long time, the Demat account becomes Dormant. The maximum duration Demat account can remain unused before it becomes dormant will be mentioned in an agreement made with DP. By paying reactivation fees to your DP, the Demat account can be reactivated.</li> <li>If the UPI mandate is not accepted within 48 hours of placing the application</li> <li>The given UPI handle is invalid</li> </ul>"
+            },
+            {
+                "question": "How do I know my allotment status?",
+                "q_slug": "how-do-i-know-my-allotment-status",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "Once the securities are allotted in an IPO, investors will be informed via email and SMS. To check allotment status, investors can visit the registrar’s website or BSE/NSE website. By providing your application number and PAN, you can check the allotment status. <br> If you have applied for an IPO via GoldenPi, you can check your allotment status on our platform in the IPO order page under Order history. "
+            },
+            {
+                "question": "Why are Bond units not allotted to me?",
+                "q_slug": "why-are-bond-units-not-allotted-to-me",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "If bond units are not allotted to you, then corresponding reasons could be<br> <ul style='list-style-position: outside;'> <li>Your application got rejected.</li> <li>Securities got fully subscribed on a first-come, first-serve basis.</li> </ul>"
+            },
+            {
+                "question": "Why can’t I invest more than Rs 5 Lakhs using UPI 2.0?",
+                "q_slug": "why-cant-i-invest-more-than-rs-2-lac-using-upi",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "National Payments Corporation of India (NPCI) has set a transaction limit of 5 lakhs in the UPI-based payments on the instant inter-bank fund transfer mechanism. Hence, you can't invest more than RS. 5 lakhs. However, you can invest more than 5 lakhs in Bond IPOs through the above mentioned offline process."
+            },
+            {
+                "question": "How can I apply on behalf of a minor?",
+                "q_slug": "how-can-i-apply-on-behalf-of-a-minor",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "Minor can open a Demat account. Guardian can operate the minor’s Demat account and participate in bond IPO. Father is the first guardian; in the absence of the father, the mother becomes the guardian. In the absence of both of the parents, legal guardians can operate the minor's Demat account. Once a minor's Demat account is accessible, the guardian can apply for an IPO like any other participant."
+            },
+            {
+                "question": "Can I change my mobile number or email after they are verified on GoldenPi?",
+                "q_slug": "can-i-change-my-mobile-number-or-email-after-they-are-verified-on-goldenPi",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": " Yes, you can update your mobile number and email id by contacting the Relationship Manager. However, you need to update your contact details before you apply for IPO or after IPO allotment is done."
+            },
+            {
+                "question": "How do I contact GoldenPi?",
+                "q_slug": "how-do-i-contact-goldenPi",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "If you have any inquiries get in touch with Customer Support at GoldenPi.<br> Phone: 080-45685666 | <a href='mailto:contact-us@goldenpi.com' target='_blank'>contact-us@goldenpi.com</a> <br> Once you complete KYC, you will be assigned a dedicated Relationship Manager to guide you in your entire investment journey."
+            },
+            {
+                "question": "What happens when I cancel my IPO application?",
+                "q_slug": "what-happens-when-i-cancel-my-ipo-application",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "When you cancel your IPO application, all bids in the application will be canceled. However, you can apply again on or before the closing date.<br> If you cancel the IPO application after funds are blocked by ASBA, your fund will be released within 48 hours of the allotment. In case the fund is not released, kindly contact the registrar of the NCD IPO issue for guidance."
+            },
+            {
+                "question": "Which UPI Apps are currently supported for IPO Application?",
+                "q_slug": "which-are-the-list-of-supported-upi-apps",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "The National Payments Corporation of India has permitted 28 UPI apps for IPO.<br><br> Here is the list of those 28 apps and their handles. <br><br> <table> <thead> <tr> <th>Sr. No.</th> <th>UPI Apps live on IPO</th> <th>Handle</th> </tr> </thead> <tbody> <tr><td>1</td> <td>BHIM Baroda Pay (only Android)</td> <td>@BARODAMPAY</td></tr><tr><td>2</td> <td>BHIM RBL Pay (Android & iOS)</td> <td>@rbl</td></tr><tr><td>3</td> <td>Bajaj Finserv by Bajaj Finance Limited (android & iOS)</td> <td>@abfspay</td></tr><tr><td>4</td><td>BHIM PayWiz (Android)</td> <td>@idbi</td></tr><tr><td>5</td> <td>BHIM (Android & iOS)</td> <td>@upi</td></tr><tr><td>6</td> <td>BHIM AUPay (Android & iOS)</td> <td>@aubank</td></tr><tr><td>7</td> <td>BHIM Axis Pay (only Android)</td> <td>@axisbank</td></tr><tr><td>8</td> <td>BHIM BANDHAN UPI (Android & iOS)</td> <td>@bandhan</td></tr><tr><td>9</td> <td>BHIM DLB UPI (Android & iOS)</td> <td>@dlb</td></tr><tr><td>10</td> <td>BHIM IndusPay (only Android)</td> <td>@indus</td></tr><tr><td>11</td> <td>BHIM KBL UPI (Android)</td> <td>@kbl</td></tr><tr><td>12</td> <td>BHIM Lotza UPI (only Android)</td> <td>@federal</td></tr><tr><td>13</td> <td>BHIM SBIPay (only Android)</td> <td>@sbi</td></tr><tr><td>14</td> <td>BHIM UCO UPI (Android & iOS)</td> <td>@uco</td></tr><tr><td>15</td> <td>Citi Mobile (Android & iOS)</td> <td>@citi & @citigold</td></tr><tr><td>16</td> <td>DhanSmart (Android & iOS)</td> <td>@dlb</td></tr><tr><td>17</td> <td>DigiBank – DBS (Android & iOS)</td> <td>@dbs</td></tr><tr><td>18</td> <td>Finzoom Investment Advisors Private Limited (INDmoney) (android & iOS)</td> <td>@inhdfc</td></tr><tr><td>19</td> <td>Freecharge (Android & iOS)</td> <td>@freecharge</td></tr><tr><td>20</td> <td>Google Pay (Android & iOS)</td> <td>@okhdfcbank, @okaxis, @oksbi, @okicici</td></tr><tr><td>21</td> <td>Groww Pay (Android & iOS)</td> <td>@yesg</td></tr><tr><td>22</td> <td>HSBC Simply Pay (Android & iOS)</td> <td>@hsbc</td></tr><tr><td>23</td> <td>IDBI Bank GO Mobile+ (Android & iOS)</td> <td>@idbi</td></tr><tr><td>24</td> <td>iMobile by ICICI Bank (Android)</td> <td>@icici</td></tr><tr><td>25</td> <td>IndOASIS (Android & iOS)</td> <td>@indianbank, @allbank</td></tr><tr><td>26</td> <td>IndusInd Bank Limited (android & iOS)</td> <td>@indie</td></tr><tr><td>27</td> <td>Kotak Mobile Banking App (Android)</td> <td>@kotak</td></tr><tr><td>28</td> <td>MobiKwik (Android & iOS)</td> <td>@ikwik</td></tr><tr><td>29</td> <td>Nxt – Union Bank of India ( iOS and Android )</td> <td>@unionbankofindia, @uboi and @unionbank</td></tr><tr><td>30</td> <td>Paytm (Android & iOS)</td> <td>@ptsbi, @ptaxis, @ptyes, @pthdfc</td></tr><tr><td>31</td> <td>PayZapp by HDFC Bank Limited (android & iOS)</td> <td>@pz</td></tr><tr><td>32</td> <td>Phone-Pe (Android & iOS)</td> <td>@ybl, @axl, @ibl</td></tr><tr><td>33</td> <td>SIB Mirror+ (only Android)</td> <td>@sib</td></tr><tr><td>30</td> <td>YES Pay Next (Android & iOS)</td> <td>@yespay</td></tr> </tbody> </table>"
+            },
+            {
+                "question": "When will I get the money back if I cancel?",
+                "q_slug": "when-will-i-get-the-money-back-if-i-cancel",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "When you cancel the IPO application after funds are blocked by ASBA, your fund will be released within 48 hours of the allotment. In case the fund is not released, you can write to <a href='mailto:contact-us@goldenpi.com' target='_blank'>contact-us@goldenpi.com</a> for guidance."
+            }
+        ]
+    },
+    {
+        "topic": "Bond Terminologies",
+        "t_slug": "bond-terminologies",
+        "qna": [
+            {
+                "question": "What are the Primary Market and Secondary Market?",
+                "q_slug": "what-are-the-primary-market-and-secondary-market",
+                "meta_tags": "Primary Market and Secondary Market",
+                "meta_desc": "The Capital market, where issuers directly issue securities, is Primary Market, capital market, where securities are traded among investors is Secondary Market.",
+                "answer": "The Capital market, where companies or governments directly issue securities (debt-based or equity-based) to raise funds, is called Primary Market. In the primary market, the issuer sells securities at predetermined prices. The buyers in the market can be financial institutions, corporates, mutual funds, and individuals.<br><br> The secondary market is the capital market, where securities are traded among investors. Trading can happen between Financial institutions, individual investors, or both. The issuer doesn't participate in trading. The price of the securities in the Secondary Market is dependent on current demand and supply.<br><br> To know about other Bond terminologies, visit <a href='blog/essentials/bond-introduction/bond-glossary-20-terms-definitions-you-need-to-know'>Bond Glossary</a>."
+            },
+            {
+                "question": "How 'Face value' is different from 'Investment Amount'?",
+                "q_slug": "how-face-value-is-different-from-investment-amount",
+                "meta_tags": "Face value and Investment Amount",
+                "meta_desc": "Face value is the price at which a Bond unit is issued by the Bond issuer. The price at which bonds are traded is called Market price",
+                "answer": "Face value is the price at which a Bond unit is issued by the Bond issuer. The price at which bonds are traded is called Market price. The Investment Amount is the sum that an investor pays to purchase a bond. This investment amount is the sum of Market price and Accrued interest."
+            },
+            {
+                "question": "What are the differences between Coupon and Yield?",
+                "q_slug": "what-are-the-differences-between-coupon-and-yield",
+                "meta_tags": "differences between Coupon and Yield",
+                "meta_desc": "The Coupon or Coupon rate is the interest rate paid by fixed-interest security such as Bond/ Debenture. The yield is the effective interest rate on bonds.",
+                "answer": "The Coupon or Coupon rate is the <b>interest rate paid by fixed-interest security</b> such as Bond/ Debenture. It is the annual payment towards the face value of a bond. The bond issuing company pays it to the bondholder. The yield is the effective interest rate on bonds. The yield will vary inversely with the market price of the Bond.<br> <b>Yield= (Coupon/ Market Price of Bond) X 100<b><br><br> Coupon and Yield are explained here in <a href='blog/essentials/bond-introduction/bond-glossary-20-terms-definitions-you-need-to-know'>'Bond Glossary.'</a>."
+            },
+            {
+                "question": "What is the Discounted Price and the Premium Price?",
+                "q_slug": "what-is-the-discounted-price-and-the-premium-price",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "The Bonds are traded at market prices that can vary from par value(par value is the price of the Bond at which the issuer issues it). If the market price is less than par value, it is called Discounted Price, and if the market price is higher than the par value, it is called Premium Price."
+            },
+            {
+                "question": "Explain the differences between Senior Bonds and Subordinates Bonds.",
+                "q_slug": "explain-the-differences-between-senior-bonds-and-subordinates-bonds",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "Senior Bonds are the bonds that are considered before other junior bonds in the hierarchy of payment during liquidation. Senior Bonds come with lower risk. Subordinate bonds come with higher returns and relatively higher risk. In the extreme case of liquidation of the Bond Issuing company, 'senior bonds' are paid off before 'subordinate bonds'."
+            },
+            {
+                "question": "Explain differences between Secured Bonds and Unsecured Bonds.",
+                "q_slug": "explain-differences-between-secured-bonds-and-unsecured-bonds",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "Secured Bonds are bonds that are collateralized by an issuer's asset or future cash flows. If the issuer defaults, then bondholders can claim the asset or the cash flow generating source.<br><br> Unsecured Bonds don’t come with any collateral. If the issuer defaults, unsecured bondholders can't claim any of the issuers' assets. Here investment decision is taken purely on trust on the issuer and credit history of the issuer. During bankruptcy, secured bonds are paid before unsecured bonds."
+            },
+            {
+                "question": "Explain Debt types- Tier I & Tier II.",
+                "q_slug": "explain-debt-types--tier-I-&-tier-II.",
+                "meta_tags": "tier i and tier ii bonds",
+                "meta_desc": "Tier I Bonds (Perpetual Bonds) can be carried on till infinity. Banks raise money via Tier II bonds to meet regulatory norms around capital adequacy. ",
+                "answer": "<b>Tier I</b>: Tier I Bonds also called Perpetual Bonds. As per BASEL III norms, theoretically, these bonds can be carried on till infinity. In reality, they come with a call option after five years or ten years from the date of issuance. It is a popular option among Banks to raise capital to meet their core capital (Tier1 capital) needs as instructed by RBI.<br><br> <b>Tier II</b>: As per BASEL III norms, Banks raise money via Tier II bonds to meet regulatory norms around capital adequacy. Tier II bonds are subordinated debt and hence not first to be paid during the liquidation process. Tier II bonds are senior to Tier I Bonds."
+            }
+        ]
+    },
+    {
+        "topic": "KYC Process",
+        "t_slug": "kyc-process",
+        "qna": [
+            {
+                "question": "What is the importance of the KYC process?",
+                "q_slug": "what-is-the-importance-of-the-kyc-process",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "KYC is the requirement set by SEBI to verify the customer details to prevent money laundering. This is a simple yet essential step that is to be undertaken by every investor."
+            },
+            {
+                "question": "What are the documents required to invest in bonds & debentures? Explain the KYC process?",
+                "q_slug": "what-are-the-documents-required-to-invest-in-bonds-&-debentures-explain-the-kyc-process",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "To invest in bonds and debentures on GoldenPi, you need the following details and documents:<br><ol><li>PAN card</li><li>Aadhaar (for identity verification via DigiLocker)</li><li>Bank account details (account number and IFSC)</li><li>Demat account details (Demat Number)</li></ol><span class=\"faq-step-heading\">Getting started with GoldenPi is simple and fully online. Here's how the KYC process works:</span><br><span class=\"faq-step-heading\">Step 1: Sign up</span><br>Sign up on GoldenPi using this link: <a href=\"https://goldenpi.com/sign-up\">https://goldenpi.com/sign-up</a>.<br><span class=\"faq-step-heading\">Step 2: Access your dashboard</span><br>After signing up, open your dashboard to begin your KYC journey, with the \"Start your KYC\" button<br><span class=\"faq-step-heading\">Step 3: Enter PAN details</span><br>Enter your PAN number, Date of Birth (as per PAN), and Name (as per PAN).<br>Based on these details, the system will fetch your records for your respective KRA KYC agency<br><span class=\"faq-step-heading\">Step 4: Complete personal details</span><br>Fill in any additional personal details required as per regulatory norms.<br><span class=\"faq-step-heading\">Step 5: Verify with Aadhaar via DigiLocker</span><br>Complete Aadhaar-based verification through DigiLocker as prompted.<br><span class=\"faq-step-heading\">Step 6: Add bank account details</span><br>Provide your bank account details. You need to share your Bank A/c number and your IFSC code with us; we use these details to verify the same.<br><span class=\"faq-step-heading\">Step 7: Add Demat details</span><br>Enter your Demat ID/Number, which you'd be able to find through your Demat provider<br><ul><li>A CDSL Demat ID is a 16-digit numeric code.</li><li>An NSDL Demat ID starts with \"IN\" followed by 14 digits.</li></ul>If your KYC is auto-approved, you will be able to start transacting on the platform. If any details require manual verification, your KYC information will be sent to the GoldenPi team for verification."
+            },
+            {
+                "question": "How long will it take to open my account with GoldenPi?",
+                "q_slug": "how-long-will-it-take-to-open-my-account-with-GoldenPi",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "It depends on the availability and proactiveness of the customer in submitting all required and correct documents. Once the customer uploads all required (and accurate) documents, the KYC process takes a maximum of 1 working day. Post this; the investor can start investing in Bonds."
+            },
+            {
+                "question": "What is CMR? Where can I get it from?",
+                "q_slug": "what-is-cmr-where-can-i-get-it-from",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "CMR stands for <b>Client Master Report; The Demat provider provides it</b>. It reads the client details like Client ID and DP ID, customer name, address, DOB, bank account, nominations, etc.<br><br> You can get your latest CMR softcopy from your registered Broker like Zerodha, HDFC Securities, etc."
+            },
+            {
+                "question": "If I don't have a CMR, can I use the Demat holding statement as a Demat proof?",
+                "q_slug": "if-i-don't-have-a-cmr-can-i-use-the-demat-holding-statement-as-a-demat-proof",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "If you don't have a CMR, you can use the Demat holding statement as Demat proof. Demat holding statements must not be more than two months old and should show the following details. <ul> <li>Status of Demat Account (active or dormant)</li> <li>Demat provider ID(8 digits)</li> <li>Client ID(8 digits)</li> <li>Demat provider logo</li> <li>Pan number of investor</li> </ul>"
+            },
+            {
+                "question": "If I don't have a canceled cheque, can I use a bank statement as a bank proof?",
+                "q_slug": "if-i-dont-have-a-canceled-cheque-can-i-use-a-bank-statement-as-a-bank-proof",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "If you don't have a canceled cheque, you can use the bank statement as bank proof. The bank statement should have the following details. <ul> <li>Bank logo</li> <li>Account Holder’s Name</li> <li>Account number </li> <li>PAN number(optional)</li> <li>IFSC code</li> <li>MICR code </li> </ul>"
+            },
+            {
+                "question": "I have an account with Zerodha. Is it sufficient, or I need to create a new account with GoldenPi?",
+                "q_slug": "i-have-an-account-with-zerodha-is-it-sufficient-or-i-need-to-create-a-new-account-with-GoldenPi",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "Yes, you need to create a new account with <a href='/sign-up'>click here</a>"
+            },
+            {
+                "question": "I have completed KYC with Zerodha. Is it sufficient, or Do I need to complete KYC with GoldenPi?",
+                "q_slug": "i-have-completed-kyc-with-zerodha-is-it-sufficient-or-do-i-need-to-complete-kyc-with-GoldenPi",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "Since GoldenPi and Zerodha transact independently, you need to complete KYC with GoldenPi separately."
+            },
+            {
+                "question": "I don't have a Demat account. How do I invest?",
+                "q_slug": "i-don't-have-a-demat-account-how-do-i-invest",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "GoldenPi will help you open a Demat account with one of the leading brokers."
+            },
+            {
+                "question": "If there is a discrepancy in the customer's name across documents, how can it be resolved and how KYC can be done?",
+                "q_slug": "If-there-is-a-discrepancy-in-the-customers-name-across-documents-how-can-it-be-resolved-and-how-kyc-can-be-done",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "Every case of discrepancy in the name is unique, and we commit to working closely with customers to resolve the same. Customers have to produce a few additional documents to resolve the issue. The extra documents to be uploaded will be informed to the customer by our KYC team."
+            },
+            {
+                "question": "What is CMR or CML ? Where can I get it from?",
+                "q_slug": "what-is-cmr-or-cml-where-can-i-get-it-from",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "CMR stands for Client Master Report and CML for Client Master List. The Demat provider provides them. It contains the client details such as Client ID and DP ID, customer name, address, DOB, bank account, nominations, etc. <br><br> You can get your latest CMR softcopy from your registered Broker like Zerodha, HDFC Securities, etc."
+            },
+            {
+                "question": "What all Documents are required for Address Proof for Indian Resident Individual?",
+                "q_slug": "what-all-documents-are-required-for-address-proof-for-IRI",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "GoldenPi accepts only the Aadhaar Card as valid address proof for Indian Resident Individuals.<br>You can provide your Aadhaar card in either of the following ways: <br><ul><li>Via Digilocker – Securely fetch your Aadhaar details directly through Digilocker,<br> OR</li><li>Manual Upload – Upload a clear image of your Aadhaar card manually.</li></ul><p>Important: Ensure the uploaded image is clear and legible. Blurry or unclear documents will lead to rejection of your KYC</p><p>Accepted file formats: <strong>JPG, JPEG, or PNG</strong>.</p><p>Maximum file size: 2 MB per document</p"
+            },
+            {
+                "question": "Why the POA document is getting rejected?",
+                "q_slug": "why-the-POA-document-is-getting-rejected",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "<p>POA (Proof of Address) may get rejected due to name mismatch as per the PAN. Ideally, the name in both the documents should be the same. However, there may be some cases where the name in both the documents is not the same.</p><p>If this is the case, you will need to provide supporting documents that confirm the name is the same. You can provide any of the following documents:</p><ul><li>Marriage certificate</li><li>Affidavit Copy</li></ul>"
+            },
+            {
+                "question": "I am not willing to share the Adhaar Details. Do you store the Adhaar Details provided?",
+                "q_slug": "i-am-not-willing-to-share-the-Adhaar-Details",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "<p>As per the Aadhaar guidelines, we cannot store your complete Aadhaar details. We store only the last 4 digits and all other digits are either masked or blacked out.</p><p>Alternatively, you can upload your Aadhaar details by masking the first 8 digits and keeping the last 4 digits unmasked. This way, your personal information remains intact.</p>"
+            },
+            {
+                "question": "In my Bank statements or Cancelled Cheque complete account no & IFSC is misssing. What shall i do?",
+                "q_slug": "in-my-bank-statements-or-cancelled-cheque-complete-account-no-&-IFSC-is-misssing-what-shall-i-do",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "<p>If the bank statement lacks the IFSC, an alternative would be to provide a canceled cheque or a copy of the passbook as supplementary proof, which shall contain the required details.</p><p>If the canceled cheque doesn't have a printed name, an alternative option is to share a bank statement where the account details and IFSC match those on the uploaded canceled cheque, facilitating our merging and acceptance process.</p><p>For name mismatch, the user can submit a bank letter, Affidavit, or Marriage certificate.</p><p>Even if these documents don't contain the required details, we request you to get in touch with your respective bank for a bank letter (signed & sealed by the bank) that clearly states these details.</p>"
+            },
+            {
+                "question": "Can we invest from a joint account? What if the other person is the primary account holder and i am the secondary?",
+                "q_slug": "can-we-invest-from-a-joint-account",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "<p>Yes, you can invest from a joint account if you are the primary holder of the account.</p><p>In case you are the secondary holder and the other person is the primary holder, all transactions would fail at the time of settlement.</p>"
+            },
+            {
+                "question": "Does this bank account will be used for the credit of interest for bond investments? If not then which account will be used for crediting of interest?",
+                "q_slug": "does-this-bank-account-will-be-used-for-the-credit-of-interest-for-bond-investments",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "<p>No, this bank account will not be used for the credit of interest for bond investments. This account will only be used in case of buying bonds through the platform.</p><p>For all bond investments, interest will be credited to the bank account mapped to the demat account that you will add in the next steps.</p>"
+            },
+            {
+                "question": "The interest amount be credited to which bank account for CFD investments?",
+                "q_slug": "the-interest-amount-be-credited-to-which-bank-account-for-CFD-investments",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "<p>For CFD Investments, Interest & Maturity Credit will be to the KYC-ed bank account.</p>"
+            },
+            {
+                "question": "There is a slight mismatch in the bank account name wrt POI/POA, what to do?",
+                "q_slug": "there-is-a-slight-mismatch-in-the-bank-account-name",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "<p>As a supporting document, a bank letter mentioning both names with the PAN number should be submitted in order to verify the details.</p>"
+            },
+            {
+                "question": "As an individual, can I add/invest from my firm's bank account?",
+                "q_slug": "as-an-individual-can-I-add-invest-from-my-firms-bank-account",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "<p>For an investment as an individual resident, you need to invest from your individual KYC-ed bank account, not your firm's bank account.</p>"
+            },
+            {
+                "question": "Can I add 2 bank accounts for investment purposes?",
+                "q_slug": "can-i-add-2-bank-accounts-for-investment-purposes",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "<p>You can add only one bank account detail at a time.</p>"
+            },
+            {
+                "question": "What are the documents required as a Bank Proof?",
+                "q_slug": "what-are-the-documents-required-as-a-Bank-Proof",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "<p>You can provide a cancelled cheque or bank statement as a proof of bank.</p><p>In the proof, the bank account number, IFSC code, name of the bank, and your name should be clearly visible.</p>"
+            },
+            {
+                "question": "What is a Demat?",
+                "q_slug": "what-is-a-demat",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "<p>A Demat account is short for Dematerialized account. It is a type of account where all your investments are deposited.Acquiring assets in physical form and keeping it handy every time you sell or purchase is not possible. Therefore,a Demat account keeps track of all your activities as an investor.</p><p>It is generally used to keep your bond and equity investments in digital form.</p>"
+            },
+            {
+                "question": "Why do you need a Demat account for the investment?",
+                "q_slug": "why-do-you-need-a-Demat-account-for-the-investment",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "<p>The bond units will be transferred in dematerialized format. Therefore, we need your Demat account details to which the bond units will be transferred.</p>"
+            },
+            {
+                "question": "I dont Have a Demat Account? How do i get one?",
+                "q_slug": "i-dont-Have-a-Demat-Account",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "<p>A Demat account can be opened digitally. You can visit any stockbroker website and open a Demat account with them.</p><p>Once the account is opened, they will provide you with a 16-digit Client ID (in case of CDSL account) or 8-digit DPID and 8-digit Client ID (in case of NSDL).</p>"
+            },
+            {
+                "question": "Where i can get my Demat Details? And what all shall i look on it?",
+                "q_slug": "where-i-can-get-my-Demat-Details",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "<p>You can get your Demat details on any of the following documents. You can get these from your broker where you have opened the Demat account.</p><ul><li>CMR (Client Master Report) / CML (Client Master List)</li><li>Holding Statement</li><li>Transaction Statement</li><li>e-Cas Statements</li><li>Client Demat Report</li></ul>"
+            },
+            {
+                "question": "Can we invest from a jointly opened Demat account? What if the other person is the primary ac holder and i am a secondary holder?",
+                "q_slug": "can-we-invest-from-a-jointly-opened-Demat-account",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": " <p>Yes, you can invest from a jointly opened Demat account but only when you are the primary account holder.</p><p>In case you are the secondary holder and the other person is the primary holder, all transactions would fail at the time of settlement.</p>"
+            },
+            {
+                "question": "How to identity Demat Account for CDSL and NSDL?",
+                "q_slug": "how-to-identity-Demat-Account-for-CDSL-and-NSDL",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "<p>CDSL has a complete numeric 16-digit Demat Account number where the first 8 digits are the DP id followed by 8 digits of the Client id.</p><p>NSDL Demat Account also has a 16-digit alphanumeric number which starts with IN. The first 8 digits are the DP id (e.g. IN123456) followed by 8 digits numeric client id.</p>"
+            },
+            {
+                "question": "Can i change my PAN once confirmed?",
+                "q_slug": "can-i-change-my-PAN-once-confirmed",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "<p>No, once the PAN is confirmed, you are not allowed to change. If in case you need to change, you can write to us on our customer support.</p>"
+            },
+            {
+                "question": "Why I am not allowed to change my PAN?",
+                "q_slug": "why-I-am-not-allowed-to-change-my-PAN",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "<p>In case the customer has verified his/her PAN before through IPO process or holds an investment with GoldenPi in any of the products, you are not allowed to change the PAN. You need to complete the KYC of the same applicant only.</p>"
+            },
+            {
+                "question": "What all should be there in PAN that I am uploading?",
+                "q_slug": "what-all-should-be-there-in-PAN-that-I-am-uploading",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "<p>PAN should be uploaded of the same mentioned PAN on earlier steps. The uploaded PAN should be clear and contain details like your Name, PAN number, Date of Birth and Father's Name.</p>"
+            },
+            {
+                "question": "Can i provide KYC documents of other applicant than the PAN applicant?",
+                "q_slug": "can-i-provide-KYC-documents-of-other-applicant-than-the-PAN-applicant",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "<p>No, the KYC documents shall be same as of the PAN applicant. If in case the documents are different, the application will be rejected after verification.</p>"
+            },
+            {
+                "question": "What is PAN?",
+                "q_slug": "what-is-PAN",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "<p>PAN is a ten-digit unique alphanumeric number issued by the Income Tax Department. It can be used as Proof of Identity."
+            },
+            {
+                "question": "What details to be filled after i have uploaded the PAN?",
+                "q_slug": "what-details-to-be-filled-after-i-have-uploaded-the-PAN",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "<p>You are required to update your Name, Father Name, PAN No. & Date of Birth. Please Note: All details shall be as per the uploaded PAN. In case any details are not as per the uploaded PAN, the KYC would be rejected.</p>"
+            },
+            {
+                "question": "What is Digilocker?",
+                "q_slug": "what-is-Digilocker",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "<p>DigiLocker is a digital locker facility provided by the Government of India under the Digital India initiative. Using this free facility you can download and store Officially Valid Documents like Aadhaar, Driving License, PAN, etc in a digital format, thereby eliminating the use of physical documents.</p>"
+            },
+            {
+                "question": "What all KYC documents are fetched from Digilocker?",
+                "q_slug": "what-all-KYC-documents-are-fetched-from-Digilocker",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "<p>GoldenPi fetches only your Proof of Identity (PAN Card) & Proof of Address (Aadhaar Card) from Digilocker. Please provide the details for Digilocker access of the same PAN applicant. If a different applicant, the KYC application will be rejected.</p>"
+            },
+            {
+                "question": "What is the process of fetching KYC document from Digilocker?",
+                "q_slug": "what-is-the-process-of-fetching-KYC-document-from-Digilocker",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "<p>To share documents via DigiLocker your Aadhaar number needs to be linked to your mobile number. Enter your Aadhaar No, and validate with the OTP shared to you by Aadhaar (UIDAI) to your Aadhaar linked mobile number. Once authorized, your KYC documents will be fetched and will be uploaded automatically in your KYC.</p>"
+            },
+            {
+                "question": "What if my Aadhaar is not linked with mobile? If not then can i use other methods to complete my KYC?",
+                "q_slug": "what-if-my-Aadhaar-is-not-linked-with-mobile",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "<p>If the Aadhaar is not linked to mobile/email, then Digilocker facility cannot be availed. But you can complete the KYC through Manual Process. In this the customer needs to upload the documents and then furnish the same details in the fields as per the document uploaded.</p>"
+            },
+            {
+                "question": "What are the documents required to proceed KYC through manual process?",
+                "q_slug": "what-are-the-documents-required-to-proceed-KYC-through-manual-process",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "<p>To complete your KYC through the manual process on GoldenPi, please keep the following documents ready:</p><ul><li>PAN Card</li><li>Aadhaar Card (serves as address proof)</li><li>Bank Details – Account number and IFSC code</li><li>Demat Account Details – DP ID and Client ID (can be obtained from your broker, e.g., Zerodha, HDFC Securities, etc.)</li></ul>"
+            },
+            {
+                "question": "How do I check that all documents that I have provided are correct?",
+                "q_slug": "how-do-i-check-that-all-documents-that-i-have-provided-are-correct",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "<p>You can check all documents along with the data provided in the review screen. You can open each accordian of the details you want to check and also edit any information if required.</p>"
+            },
+            {
+                "question": "What is Start Over?",
+                "q_slug": "what-is-Start-Over",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "<p>Start Over is a functionality that allows you to reset the entire KYC process and delete the data and documents that have been previously uploaded. However, it will not reset the PAN associated with the profile. This means that even after you have used the 'Start Over' function, you will still be required to provide KYC of the same PAN applicant.</p>"
+            },
+            {
+                "question": "What are highly rated bonds?",
+                "q_slug": "What-are-highly-safe-bonds",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "<p>Highly rated bonds are fixed-income securities issued by entities with high credit ratings, indicating their ability to repay their debt obligations.</p>"
+            },
+            {
+                "question": "Who issues highly rated bonds?",
+                "q_slug": "Who-issues-highly-safe-bonds",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "<p>Highly rated bonds are issued by government entities or blue-chip companies with strong creditworthiness.</p>"
+            },
+            {
+                "question": "What is the credit rating of highly rated bonds?",
+                "q_slug": "What-is-the-credit-rating-of-highly-safe-bonds",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "<p>Highly rated bonds are of AAA credit rating with highest credit quality, indicating their ability to repay their debt obligations.</p>"
+            },
+            {
+                "question": "What is the difference between highly rated bonds and high yield bonds?",
+                "q_slug": "What-is-the-difference-between-highly-safe-bonds-and-high-yield-bonds?",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "<p>Highly rated bonds are issued by entities with high credit ratings, making them low-risk investments, while high yield bonds are issued by companies with lower credit ratings, making them riskier investments with higher potential returns.</p>"
+            },
+            {
+                "question": "What are the benefits of investing in highly rated bonds?",
+                "q_slug": "What-are-the-benefits-of-investing-in-highly-safe-bonds",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "<p>Investing in highly rated bonds has several benefits, including low risk, steady income, diversification, and potential for capital preservation.</p>"
+            },
+            {
+                "question": "Are highly rated bonds a good investment option?",
+                "q_slug": "Are-highly-safe-bonds-a-good-investment-option",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "<p>Yes, highly rated bonds are an excellent option for risk-averse investors looking to diversify their portfolios and receive steady income through interest payments.</p>"
+            },
+            {
+                "question": "How do I invest in highly rated bonds?",
+                "q_slug": "How-do-I-invest-in-highly-safe-bonds",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "<p>Highly rated bonds can be purchased through a broker or financial institution, either individually or as part of a bond fund.</p>"
+            },
+            {
+                "question": "What is the minimum investment required to invest in highly rated bonds?",
+                "q_slug": "What-is-the-minimum-investment-required-to-invest-in-highly-safe-bonds",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "<p>The minimum investment required to invest in highly rated bonds varies depending on the issuer and the brokerage firm or financial institution facilitating the investment.</p>"
+            },
+            {
+                "question": "Can I redeem highly rated bonds before maturity?",
+                "q_slug": "Can-I-redeem-highly-safe-bonds-before-maturity",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "<p>Yes, highly rated bonds can typically be redeemed before maturity, although early redemption may result in penalties or lower returns.</p>"
+            },
+            {
+                "question": "Are there risks associated with investing in high-yield bonds?",
+                "q_slug": "Are-there-risks-associated-with-investing-in-high-yield-bonds",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "<p>These bonds typically have a lower credit rating than other bonds, indicating a higher risk. Because of the higher risk, high-yield bonds tend to be more volatile than other types of bonds. They may also be less liquid, which can make it difficult to sell them if you need to raise cash in a hurry.</p>"
+            },
+            {
+                "question": "Are high-yield bonds a good investment?",
+                "q_slug": "Are-high-yield-bonds-a-good-investment",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "<p>In contrast to other assets, high-yield bonds offer reliable income. If a high-yield issuer requests to have their bonds called before maturity, bondholders are compensated with a premium for the inconvenience. This is to make up for any losses experienced when some bonds default. Doing this helps investors feel more secure about their investment.</p>"
+            },
+            {
+                "question": "What is the maximum maturity period of high-yield bonds?",
+                "q_slug": "What-is-the-maximum-maturity-period-of-high-yield-bonds",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "<p>High-yield bonds typically mature in 5-7 years from the time of investing.</p>"
+            },
+            {
+                "question": "What is the minimum investment required to invest in Public Sector Bank Bonds?",
+                "q_slug": "What-is-the-minimum-investment-required-to-invest-in-Public-Sector-Bank-Bonds",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "<p>The minimum investment amount for public sector bank bonds is typically Rs. 10,000.</p>"
+            },
+            {
+                "question": "What is the credit rating of Public Sector Bank Bonds?",
+                "q_slug": "What-is-the-credit-rating-of-Public-Sector-Bank-Bonds",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "<p>Public sector bank bonds are rated by credit rating agencies, such as CRISIL, ICRA, and CARE, to indicate the creditworthiness of the issuer.</p>"
+            },
+            {
+                "question": "How are the returns on Public Sector Bank Bonds calculated?",
+                "q_slug": "How-are-the-returns-on-Public-Sector-Bank-Bonds-calculated",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "<p>Returns on public sector bank bonds are calculated as the difference between the purchase price and the redemption value of the bond.</p>"
+            },
+            {
+                "question": "Can Public Sector Bank Bonds be sold in the secondary market?",
+                "q_slug": "Can-Public-Sector-Bank-Bonds-be-sold-in-the-secondary-market",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "<p>Yes, public sector bank bonds can be sold in the secondary market, providing investors with liquidity if they need to exit their investment.</p>"
+            },
+            {
+                "question": "What is the maturity period of Public Sector Bank Bonds?",
+                "q_slug": "What-is-the-maturity-period-of-Public-Sector-Bank-Bonds",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "<p>Public sector bank bonds usually have a maturity period of 5-10 years.</p>"
+            },
+            {
+                "question": "How can I invest in Public Sector Bank Bonds?",
+                "q_slug": "How-can-I-invest-in-Public-Sector-Bank-Bonds",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "<p>Public sector bank bonds can be purchased directly from the issuer or through a broker or mutual fund.</p>"
+            }
+        ]
+    },
+    {
+        "topic": "Investment Process and Accounts",
+        "t_slug": "investment-process-and-accounts",
+        "qna": [
+            {
+                "question": "What is the process for investment through GoldenPi?",
+                "q_slug": "what-is-the-process-for-investment-through-GoldenPi",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "Investing through GoldenPi is simple and seamless:<br><ul><li>KYC Verification – Start by completing your Know Your Customer (KYC) process to verify your identity and investment eligibility.</li><li>Browse & Choose Bonds – Explore a wide range of bonds and debentures available on the GoldenPi platform.</li><li>Place Your Order – Select your preferred bond and place the investment order online.</li><li>Secure Payment – Transfer the investment amount directly to the exchange’s settlement account (ICCL/NSCCL) maintained with the Reserve Bank of India.</li><li>Allotment & Credit – Once the transaction is processed, the bonds/debentures are allotted and credited to your Demat account.</li></ul>GoldenPi ensures a completely digital, hassle-free, and transparent investment experience, handling all required documentation for you."
+            },
+            {
+                "question": "Do I have to transfer money to GoldenPi to invest?",
+                "q_slug": "do-I-have-to-transfer-money-to-GoldenPi-to-invest",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "<b>No.</b> You need to transfer the investment amount to the counterparty settlement authority’s (ICCL/ NSCCL) Bank Account held with Reserve Bank of India. The money transfer mode is compulsorily RTGS."
+            },
+            {
+                "question": "What is the minimum investment amount?",
+                "q_slug": "what-is-the-minimum-investment-amount",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "You can start investing in bonds for as low as Rs. 10,000. However, it could vary depending on your investment choice."
+            },
+            {
+                "question": "Should I purchase only through the Demat account provided by Zerodha?",
+                "q_slug": "should-i-purchase-only-through-the-demat-account-provided-by-Zerodha",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "Demat account is mandatory, and the Demat account <b>can be opened with any Demat provider</b>. Demat providers are Stock Brokers like Zerodha, HDFC Securities, Angel Broking, etc."
+            },
+            {
+                "question": "What is the role of ICCL and NSCCL?",
+                "q_slug": "What-is-the-role-of-ICCL-and-NSCCL",
+                "meta_tags": "ICCL and NSCCL, settlement in bond trading",
+                "meta_desc": "NSCCL & ICCL are settlement bodies regulated by SEBI. These are clearing corporations to settle the trade to eliminate counterparty settlement risk.",
+                "answer": "<a href='https://www.nseclearing.in/' target='_blank'>National Securities Clearing Corporation Ltd</a> (NSCCL) and <a href='https://www.icclindia.com/' target='_blank'>Indian Clearing Corporation Ltd</a> (ICCL) are settlement bodies regulated by SEBI. These are clearing corporations to settle the trade to eliminate counterparty settlement risk. As per regulatory requirements, all trades must be settled through ICCL or NSCCL to ensure compliance and investor protection."
+            },
+            {
+                "question": " How do I transfer the amount to ICCL/NSCCL?",
+                "q_slug": "how-do-i-transfer-the-amount-to-ICCL-or-NSCCL",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "ICCL and NSCCL accept payments via RTGS. The Bank Account of both these entities is held with the <b>Reserve Bank of India</b>."
+            },
+            {
+                "question": "What are account details for ICCL/NSCCL where I can transfer the amount?",
+                "q_slug": "what-are-account-details-for-ICCL-or-NSCCL-where-i-can-transfer-the-amount",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "Here are the account details of ICCL and NSCCL.<br><br> ICCL<br> <table> <tr> <th >Beneficiary Name</th> <td>ICCL</td> </tr> <tr> <th >Bank name</th> <td>Reserve Bank Of India</td> </tr> <tr> <th >IFSC</th> <td>ICLL0000001</td> </tr> <tr> <th >Account No</th> <td>8715962</td> </tr> <tr> <th >Branch</th> <td>Fort Mumbai</td> </tr> </table><br>NSCCL<br> <table> <tr> <th >Beneficiary Name</th> <td>NSCCL</td> </tr> <tr> <th >Bank name</th> <td>Reserve Bank Of India</td> </tr> <tr> <th >IFSC</th> <td>XNSE0000001</td> </tr> <tr> <th >Account No</th> <td>8715106</td> </tr> <tr> <th >Branch</th> <td>Mumbai</td> </tr> </table>"
+            },
+            {
+                "question": "How much time does it take for a transaction to complete?",
+                "q_slug": "how-much-time-does-it-take-for-a-transaction-to-complete",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "For Bonds and Debentures purchased via ICCL/NSCCL, the units are transferred to your Demat account on the same day when the RTGS payment is made."
+            },
+            {
+                "question": "How long will it take for the units to reflect in my account?",
+                "q_slug": "how-long-will-it-take-for-the-units-to-reflect-in-my-account",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "Units will be transferred to the customer's Demat account on the same day of payment. However, in some rare cases, units may not appear in the customer's Demat account on the same day. In such a scenario, customers can request their Broker for a consolidated holding statement."
+            },
+            {
+                "question": "Should customers do due diligence before investing in bonds?",
+                "q_slug": "should-customers-do-due-diligence-before-investing-in-bonds",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "We request all our customers to do thorough due diligence before investing in bonds and debentures and not to take any decision solely based on content present on the GoldenPi platform."
+            }
+        ]
+    },
+    {
+        "topic": "Bond Pricing",
+        "t_slug": "bond-pricing",
+        "qna": [
+            {
+                "question": "What is the relationship between bond yield and bond price?",
+                "q_slug": "what-is-the-relationship-between-bond-yield-and-bond-price",
+                "meta_tags": " bond yield ,bond price,relationship between bond yield and bond price,",
+                "meta_desc": "The yield is the effective interest rate on bonds. The yield will vary inversely with the market price of the Bond. To know more, click here.",
+                "answer": "The yield is the effective interest rate on bonds. The yield will vary inversely with the market price of the Bond.<br> <b>Yield= (Coupon/ Market Price of Bond) X 100</b><br><br> Interest payouts on bonds are fixed; an increase in bond price means you(or buyer) pay more for the same returns, so effective returns are less. Another way is also true: if bond prices decrease, you (or buyer) are paying less for the same returns; hence effective returns are more. <b>Thus bond yield and bond price are inversely related.</b>."
+            },
+            {
+                "question": "Why does the Yield of a Bond fluctuate?",
+                "q_slug": "why-does-the-yield-of-a-bond-fluctuate",
+                "meta_tags": "Why does the Yield of a Bond fluctuate",
+                "meta_desc": "Yield & bond price are inversely related: Interest is fixed; an increase in bond price means you pay more for the same returns, so effective returns are less.",
+                "answer": "The yield is the effective interest rate that one earns from bonds. It is a function of coupon and market price. As the market price of Bonds fluctuates due to varying macroeconomic and sector-specific/ issuer-specific factors, so the Bond Yields also change with time. However, it is to be kept in mind that once an investor has purchased a Bond at a certain price, the investor’s yield remains fixed till maturity of the Bond. "
+            },
+            {
+                "question": "What is the difference between YTC, YTM, and Coupon?",
+                "q_slug": "what-is-the-difference-between-YTC-YTM-and-coupon",
+                "meta_tags": "difference between YTC, YTM, and Coupon",
+                "meta_desc": "The Coupon is the interest rate paid by Bond. Bonds can get called back by the issuer on the call date, so the 'call' is proxy for 'maturity.' Click here. ",
+                "answer": "Yield to maturity(YTM) is the effective return that an investor gets if he/she holds the Bond until maturity. In the case of callable bonds, Bonds can get called back by the issuer on the call date, so the callable date becomes a proxy for the maturity date. The effective returns calculated until this callable date is called the Yield to Call (YTC). The coupon of a Bond is the fixed interest that a Bond pays annually."
+            },
+            {
+                "question": "What is the settlement amount or consideration amount for a bond?",
+                "q_slug": "what-is-the-settlement-amount-or-consideration-amount-for-a-bond",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "The settlement amount is the amount the buyer has to pay to own bonds. The settlement amount is the sum of the market price of the Bond and accrued interest (that has got accrued since the last Interest Payment Date)."
+            },
+            {
+                "question": "What is accrued interest? Does the settlement amount include accrued interest in it?",
+                "q_slug": "what-is-accrued-interest-does-the-settlement-amount-include-accrued-interest-in-it",
+                "meta_tags": "accrued interest, settlement amount",
+                "meta_desc": "Accrued interest is the amount that the bondholder is supposed to get from the bond issuer, but it is yet to be paid.",
+                "answer": "<b>Accrued interest</b> is the amount that the bondholder is supposed to get from the bond issuer, but it is yet to be paid. If the present bondholder sells his Bond before maturity, he has to get the interest until the date of the sale. Here can be a time gap between the last interest payout he received until the date he sells it. As the next interest payout goes to the buyer/ new bondholder, the buyer must pay this accrued interest to the seller/ previous bondholder, along with the selling price of the Bond. The settlement amount is the amount the buyer has to pay to own bonds. The <b>settlement amount</b> is the sum of the market price of the Bond and accrued interest."
+            },
+            {
+                "question": "Why is there a price discrepancy between NSE/ BSE and GoldenPi?",
+                "q_slug": "why-is-there-a-price-discrepancy-between-NSE-or-BSE-and-GoldenPi",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "On the exchange, i.e., NSE and BSE, there is infrequent buying and selling for bonds. <b> So, most of the time, the prices are shown there are of the last traded value, which would be related to a transaction that would have happened quite some time back.<br><br> On the GoldenPi platform, all the prices of the inventory are fresh and of the day.</b> We get the latest updated prices from Bond Institutions daily. We show the latest and the best price (lowest) for any Bond on our platform based on these massive amounts of Bonds inventory that we aggregate on our platform."
+            }
+        ]
+    },
+    {
+        "topic": "Interest Payments and Returns",
+        "t_slug": "interest-payments-and-returns",
+        "qna": [
+            {
+                "question": "Once a Bond matures, how do I get my money back?",
+                "q_slug": "once-a-Bond-matures-how-do-i-get-my-money-back",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "For Bonds/Debentures, the money automatically gets remitted to your bank account on the date of maturity."
+            },
+            {
+                "question": "Where will I receive my interest payment?",
+                "q_slug": "where-will-I-receive-my-interest-payment",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "The Interest payouts from Bonds get credited to the Bond Holder’s Bank account that is attached to his/her Demat account."
+            },
+            {
+                "question": "Will I get any notification when my account gets credited with interest payouts bonds?",
+                "q_slug": "will-i-get-any-notification-when-my-account-gets-credited-with-interest-payouts-bonds",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "Issuer declares about interest payments on BSE/NSE 15 days in advance. But personalized notifications or alerts are not always sent by the issuer. As we understand, alerts/notifications on Interest Payments (or redemption/ call) are required by Investors. GoldenPi is working on automating these notifications/alerts via our platform. Once this becomes functional, we shall inform our investors."
+            },
+            {
+                "question": "Can the issuer skip interest payment of Tier I & II bonds?",
+                "q_slug": "can-the-issuer-skip-interest-payment-of-tier-I-&-II-bonds",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "If the issuer fails to maintain a certain capital ratio, then the issuer can skip the interest payments of Tier I and Tier II bonds. Also, in the event that a Bank is suffering losses and does not have enough capital reserves to pay interests of its Tier I, it can skip interest income of Tier I Bonds. If it still falls short of reserves in paying the interest of Tier II Bonds, it can skip the payment for these Tier II Bonds as well."
+            },
+            {
+                "question": "Can there be a delay in getting interest payouts on bond investment?",
+                "q_slug": "can-there-be-a-delay-in-getting-interest-payouts-on-bond-investment",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "Generally, there wouldn't be a delay in interest payouts. Exemptions are public holidays or unforeseen circumstances. In case the issuer delays in paying interest or principal amount on maturity, then the issuer may have to pay some additional interest as a penalty along with the due interest amount to the bondholder. The specifics around this delay in payment are explicitly mentioned in the Information Memorandum of every Bond."
+            },
+            {
+                "question": "What happens when the bank does not exercise the call date?",
+                "q_slug": "what-happens-when-the-bank-does-not-exercise-the-call-date",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "If the issuer doesn't exercise the call date, the investor continues to get interest payouts until bonds mature or are called back by the issuer later. "
+            },
+            {
+                "question": "How can I change my bank details for interest payment?",
+                "q_slug": "how-can-i-change-my-bank-details-for-interest-payment",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "To change the bank details, you need to reach your Demat provider; they will facilitate it."
+            },
+            {
+                "question": "How would I know about Interest Payment(IP) date and Interest Payment Amount? How can I get details on cash flow from a Bond?",
+                "q_slug": "how-would-i-know-about-interest-payment-date-and-interest-payment-amount-how-can-i-get-details-on-cash-flow-from-a-Bond",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "The details like IP dates, IP amount, and cash flow are shown in the Details page of every Bond on the GoldenPi platform. Alternatively, an investor can read up the Information Memorandum of a BOnd to know about these details."
+            }
+        ]
+    },
+    {
+        "topic": "Taxation on Returns",
+        "t_slug": "taxation-on-returns",
+        "qna": [
+            {
+                "question": "What is the tax rate on the interest earned from bonds?",
+                "q_slug": "what-is-the-tax-rate-on-the-interest-earned-from-bonds",
+                "meta_tags": "What is the tax rate on the interest earned from bonds",
+                "meta_desc": "Interest earned on bonds issued by companies is subject to a 10% TDS ( Tax Deducted at Source ) for Individuals/HUF and other entities. TDS is only applicable to bonds issued by companies. Government bonds such as sovereign gold bonds are exempt from the TDS provision.",
+                "answer": "Interest on bonds issued by companies is subject to 10% TDS if the annual interest exceeds ₹5,000 per issuer for resident individuals and HUFs.However, tax-free bonds and government securities (including Sovereign Gold Bonds) are exempt from TDS.Please note, the interest earned is taxable as per your income tax slab, even if TDS is not deducted."
+            },
+            {
+                "question": "Can individuals get tax exemption or lower tax rates on the interest earned from bonds?",
+                "q_slug": "can-individuals-get-tax-exemption-or-lower-tax-rates-on-the-interest-earned-from-bonds",
+                "meta_tags": "Can individuals get tax exemption or lower tax rates on the interest earned from bonds?",
+                "meta_desc": "Individuals who are Indian residents and have a tax exemption or are subject to lower tax rates (less than 10%). Individuals  can submit either Form 15G (if they are below 60 years of age) or Form 15H (if they are 60 years of age or older) to avoid deduction of tax at source.",
+                "answer": "Individuals who are Indian residents and have a tax exemption or are subject to lower tax rates (less than 10%). Individuals  can submit either Form 15G (if they are below 60 years of age) or Form 15H (if they are 60 years of age or older) to avoid deduction of tax at source."
+            },
+            {
+                "question": "What are forms 15 G & 15H? Who needs to submit this form?",
+                "q_slug": "what-are-forms-15-g-15h",
+                "meta_tags": "What are forms 15 G & 15H Who needs to submit this form",
+                "meta_desc": "Individuals can use self-declaration forms, such as Forms 15G and 15H, to request tax exemption or lower tax rates on interest earned from bonds. Form 15G is for individuals  who are below 60 years old, and Form 15H is for Individuals who are 60 or older(above) . These forms must be submitted to the company that issues the bonds and is responsible for paying the interest.",
+                "answer": "Individuals can use self-declaration forms, such as Forms 15G and 15H, to request tax exemption or lower tax rates on interest earned from bonds. Form 15G is for individuals  who are below 60 years old, and Form 15H is for Individuals who are 60 or older(above) . These forms must be submitted to the company that issues the bonds and is responsible for paying the interest."
+            },
+            {
+                "question": "What happens if Forms 15G/15H are not submitted?",
+                "q_slug": "what-happens-if-forms-15g-15h-are-not-submitted",
+                "meta_tags": "What happens if Forms 15G/15H are not submitted",
+                "meta_desc": "If Forms 15G/15H are not submitted and the interest earned exceeds the tax exemption limit or tax rate, the bond-issuing company will deduct TDS (Tax Deducted at Source) at the applicable tax rate.",
+                "answer": "If Forms 15G/15H are not submitted and the interest earned exceeds the tax exemption limit or tax rate, the bond-issuing company will deduct TDS (Tax Deducted at Source) at the applicable tax rate."
+            },
+            {
+                "question": "Where do I submit the form?",
+                "q_slug": "where-do-i-submit-the-form",
+                "meta_tags": "Where do I submit the form?",
+                "meta_desc": "The Documents should be submitted to the Registrar's office at least a week before the Record Date, or as required. If this is not done, then the tax applicable on the interest will be deducted at source by the Issuer on either accrual or payment of interest, as per the IT Act's provisions or any other relevant statutory modification, enactment, or notification.",
+                "answer": "The Documents should be submitted to the Registrar's office at least a week before the Record Date, or as required. If this is not done, then the tax applicable on the interest will be deducted at source by the Issuer on either accrual or payment of interest, as per the IT Act's provisions or any other relevant statutory modification, enactment, or notification."
+            },
+            {
+                "question": "Where do I find the issuer name/registrar?",
+                "q_slug": "where-do-i-find-the-issuer-name-registrar",
+                "meta_tags": "Where do I find the issuer name/registrar",
+                "meta_desc": "List of the issuer/registrar can be obtained from NSDL Portal: https://nsdl.co.in/master_search.php",
+                "answer": "List of the issuer/registrar can be obtained from NSDL Portal: <a href='https://nsdl.co.in/master_search.php'>https://nsdl.co.in/master_search.php</a>"
+            },
+            {
+                "question": "Are returns earned from my bond investment taxable?",
+                "q_slug": "are-returns-earned-from-my-bond-investment-taxable",
+                "meta_tags": "tax saving options, Are returns earned from my bond investment taxable",
+                "meta_desc": "For interest earned from Taxable Bonds, the earnings are taxable. For interests earned from Tax-Free Bonds, the earnings are 100% tax-free. Read this. ",
+                "answer": "For interest earned from Taxable Bonds, the earnings are taxable. For interests earned from Tax-Free Bonds, the earnings are 100% tax-free. Also, capital gains earned from selling any Bond (taxable and tax-free) before maturity are subject to capital gains taxation rules. Here is a blog that explains <a href='blog/essentials/bond-market/taxation-on-gains-from-bond-investments'>Taxation on Gains from Bond Investments</a>."
+            },
+            {
+                "question": "What are 54EC bonds? And how to purchase 54EC bonds?",
+                "q_slug": "what-are-54EC-bonds-and-how-to-purchase-54EC-bonds",
+                "meta_tags": "54EC bonds, capital gain bonds",
+                "meta_desc": "54EC Bonds are Capital Gain Tax Exemption Bonds that provide 100% tax exemption on the long term capital gain earned by selling any property.",
+                "answer": "54EC Bonds are Capital Gain Tax Exemption Bonds that provide 100% tax exemption on the long term capital gain earned by selling any property. These bonds are the best options to save tax after the property sale. But conditions apply, such as the time gap between property sale and bond investment can not exceed six months. Also, the investment limit in 54EC Bonds is 50 lakhs.<br><br> Note: 54 EC Bonds do not provide any exemption on short term capital gains."
+            }
+        ]
+    },
+    {
+        "topic": "Invest as an NRI",
+        "t_slug": "invest-as-an-nri",
+        "qna": [
+            {
+                "question": "Can an NRI invest in Indian Bonds and NCDs?",
+                "q_slug": "can-an-nri-invest-in-indian-bonds-and-NCDs",
+                "meta_tags": "NRI investment in NCDs",
+                "meta_desc": "NRIs can invest in the Indian Bond Market. However, please note that not all Bonds are eligible for investment by NRIs.",
+                "answer": "Yes, as per RBI norms, NRIs can invest in the Indian Bond Market. However, please note that not all Bonds are eligible for investment by NRIs."
+            },
+            {
+                "question": "Which are the documents required for the KYC process for Indian NRI Bond investors?",
+                "q_slug": "which-are-the-documents-required-for-the-kyc-process-for-indian-nri-bond-investors",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "Before opening an account, NRIs must ensure their residential status is updated to <strong>Non-Resident</strong> on the Income Tax Department (ITD) website.<br><br>Key Notes:<br><ul><li>GoldenPi accounts for NRIs can only be opened through the offline process.(Unlike resident Indian accounts, which can be opened online.)</li></ul><br>Documents Required for NRI/PIO Account Opening <br><ul><li>Identity & Status Documents <ul><li>Indian Passport Holders: <ul><li>Self-attested and notarised copy of the valid Indian passport (must mention place of birth as India).</li><li>Valid visa copy.</li></ul></li><li>Foreign Passport Holders: <ul><li>Self-attested and notarised copies of: <ul><li>Foreign passport.</li><li>Valid visa.</li><li>PIO/OCI/Resident card.</li></ul></li></ul></li></ul><li>PAN Card <ul><li>Self-attested and notarised copy.</li></ul></li><li>Address Proof <ul><li>Indian Address (if available): <ul><li>Self-attested and notarised copy.</li></ul></li><li>Overseas Address Proof (in English):(Any one of the following documents)<ul><li>Driving license.</li><li>Foreign passport.</li><li>Utility bill.</li><li>Bank statement.</li><li>Banker’s letter (on the bank’s official letterhead – PDF format).</li><li>Rental/lease agreement or sale deed.</li><li>Mariner’s declaration or certified copy of CDC (for Merchant Navy NRIs).</li><li>Resident permit card.</li><li>Overseas Citizen of India (OCI) card.</li></ul></li></ul></li><li>Bank & Financial Details <ul><li>Self-attested, personalized cancelled cheque or bank statement from an NRO account.</li><li>FATCA Declaration.</li><li>Income Proof (mandatory for CSC – Clients of Special Category)(Any one of the following):<ul><li>Bank statement/passbook (last 6 months).</li><li>Latest salary slip.</li><li>Form 16 or ITR acknowledgement.</li><li>Net worth certificate.</li><li>Statement of demat holdings.</li></ul></li></ul></li></ul><br>Attestation Requirements <br>The following documents must be self-attested and notarised: <ul><li>PAN card.</li><li>Passport.</li><li>Indian and foreign address proof.</li></ul><br>Accepted Notarising Authorities: <ul><li>Authorised officials of overseas branches of Indian scheduled commercial banks.</li><li>Public notaries.</li><li>Court magistrates or judges.</li><li>Scheduled or multinational banks registered in India.</li><li>Indian Embassy or Consulate General in your country (visit <a href='https://www.eoi.gov.in/' target='_blank'>eoi.gov.in</a>).</li></ul><br><p>The attesting authority must stamp Verified with Original, and mention their name, designation, signature, and date.</p><br>Exceptions (When Notarization is Not Required): <ul><li>If the NRI is present in India and submits documents directly at a GoldenPi Office. <ul><li>Documents must be self-attested, and originals must be presented.</li><li>Carry a copy of the latest immigration stamp.</li></ul></li></ul><br>Once you have completed the form, please send the application form along with the required documents to the following registered address: <br>KYC Team, <br>No. 36/5, 2nd Floor, Hustlehub Tech Park,<br>Sector 2, HSR Layout,<br>Bengaluru, Karnataka - 560102 <br><br>When we receive the required documents, we will verify the details and complete the KYC process. We will then send you a confirmation email regarding the completion of the KYC."
+            },
+            {
+                "question": "Which are the NRI eligible bonds?",
+                "q_slug": "which-are-the-nri-eligible-bonds",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "NRIs can invest in Indian Bonds. GoldenPi offers a seamless platform for bond investment. Check out information memorandum of the bond to find out NRI investment eligibility"
+            },
+            {
+                "question": "How can I reach the Relationship Manager at GoldenPi?",
+                "q_slug": "how-can-i-reach-the-relationship-manager-at-GoldenPi",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "You can write to us at <a href='mailto:contact-us@goldenpi.com' target='_blank'>contact-us@goldenpi.com</a> .GoldenPi's Investment Manager will get in touch with you. You can also call your Investment manager directly at his/ her official phone number. "
+            }
+        ]
+    },
+    {
+        "topic": "Invest as a Corporate, NGO, HUFs",
+        "t_slug": "invest-as-a-corporate-NGO-HUFs",
+        "qna": [
+            {
+                "question": "Which are the documents required for KYC of corporate investors?",
+                "q_slug": "which-are-the-documents-required-for-kyc-of-corporate-investors",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "<ul><li>Certificate of incorporation.</li><li>Memorandum and Articles of Association.</li><li>Board Resolution for investment in securities market.</li><li>Power of Attorney granted to its managers, officers or employees, as the case may be, to transact on its behalf.</li><li>Authorised signatories list with specimen signatures.</li><li>Copy of the balance sheet for the last financial year (initially for the last two financial years and subsequently for every last financial year).</li><li>Latest share holding pattern including list of all those holding control, either directly or indirectly, in the company in terms of SEBI takeover Regulations, duly certified by the company secretary/whole time director/ MD (to be submitted every year).</li><li>Photograph, POI, POA, PAN and DIN numbers of whole time directors/two directors in charge of day to day operations.</li><li>Photograph, POI, POA, PAN of individual promoters holding control - either directly or indirectly.</li></ul>"
+            },
+            {
+                "question": "How can I find bonds of short term investment for corporate capital?",
+                "q_slug": "how-can-i-find-bonds-of-short-term-investment-for-corporate-capital",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "<a href='/collections/bonds-for-short-term-investment'>Click here</a> to view list of short term bonds for corporate capital investment."
+            },
+            {
+                "question": "Which are the documents required for KYC of an NGO?",
+                "q_slug": "which-are-the-documents-required-for-kyc-of-an-NGO",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "<ul> <li>PAN of NGO</li> <li>Address Proof of NGO</li> <li>Canceled cheque of NGO Bank Account from where funds will be invested</li> <li>Latest CMR copy as proof of the NGO's Demat Account. In case you do not have it, you can request your Demat provider to share it.</li> <li>Self-attested copy of the resolution (to invest in Bonds) along with a list of authorized signatories</li> <li>A latest certified true copy of Trust deed</li> <li>Certificate of registration</li> <li>Self-attested pan card of Trustees authorized to execute the documents.</li> </ul>"
+            },
+            {
+                "question": "Which are the documents required for KYC of a HUF?",
+                "q_slug": "which-are-the-documents-required-for-KYC-of-a-HUF",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "<ul><li>POI (PAN) of HUF.</li><li>POA (Aadhaar/Voter Id/ Driving License/Passport) of 'Karta'.</li><li>Passport size photo of 'Karta'.</li><li>SB account Cancelled cheque/ Bank Statement of HUF (With the name, complete account number and IFSC).</li><li>Demat A/C proof - Latest CMR/CML copy of HUF.</li><li>Deed of declaration of HUF/ List of coparceners.</li></ul>"
+            }
+        ]
+    },
+    {
+        "topic": "Investment Process",
+        "t_slug": "investment-process",
+        "qna": [
+            {
+                "question": "Why do I see a change in the settlement amount?",
+                "q_slug": "why-do-i-see-a-change-in-the-settlement-amount",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "The bond price, also known as the settlement amount, that is displayed on the website comprises both the market price and the accrued interest. Interest accrues on a daily basis until the purchase and the market price also fluctuates daily. Therefore, If there is a time gap of a day or more than a day between adding bond units into the cart and final purchase then you will see a change in the settlement amount. "
+            },
+            {
+                "question": "How do I pay for my purchase?",
+                "q_slug": "how-do-i-pay-for-my-purchase",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "You can pay for your bond purchase via net banking on the payment gateway."
+            },
+            {
+                "question": "When will I receive bond units in my Demat?",
+                "q_slug": "when-will-i-receive-bond-units-in-my-demat",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "Once your order is settled on T+1 day, the bond units will be credited to your Demat account."
+            },
+            {
+                "question": "What happens if my order gets canceled after payment?",
+                "q_slug": "what-happens-if-my-order-gets-canceled-after-payment",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "If the order is canceled, your amount will be refunded fully within 48 working hours."
+            }
+        ]
+    },
+    {
+        "topic": "Bonds Offline Flow",
+        "t_slug": "bonds-offline-flow",
+        "qna": [
+            {
+                "question": "Why is the Yield different from the coupon?",
+                "q_slug": "why-is-the-yield-different-from-the-coupon",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "The coupon is the fixed rate of interest promised by the issuer, whereas yield is effective returns from the bond investment. Yield is dependent on the market price, and the yield varies inversely to the bond’s market price."
+            },
+            {
+                "question": "Why do I need to pay accrued interest?",
+                "q_slug": "why-do-i-need-to-pay-accrued-interest",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "If the present bondholder sells his Bonds, he has to get the interest until the date of the sale. Here can be a time gap between the last interest payout he received until he sells them. As the next interest payout goes to the buyer, the buyer must pay this accrued interest to the seller, in addition to the Bond’s selling price."
+            },
+            {
+                "question": "How will I receive the interest payment?",
+                "q_slug": "how-will-i-receive-the-interest-payment",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "The interest payment will be credited to the bank account associated with your Demat account as per the predefined interest payment schedule of the bond."
+            },
+            {
+                "question": "How can I modify my Demat details for this transaction?",
+                "q_slug": "how-can-i-change-my-demat-account",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "To modify your Demat account, visit your 'Profile' page and select the pencil icon under 'Demat Details'. Then provide the DPID & Client ID for the new Demat account, follow the steps to complete the process and ensure to set the new Demat account as default."
+            },
+            {
+                "question": "How can I modify my Bank details for this transaction?",
+                "q_slug": "how-can-i-change-my-bank-account",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "To modify your Bank account, visit the 'Profile' section and select the pencil icon under 'Bank Details'. Then provide Account No. & IFSC code of the new Bank account, follow the steps to complete the process and ensure to set the new Bank account as default."
+            },
+            {
+                "question": "What is a counterparty?",
+                "q_slug": "what-is-a-counterparty",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "A counterparty is the other party that participates in a financial transaction, and every transaction must have a counterparty for the transaction to go through. Buyer and seller are counterparties to each other."
+            },
+            {
+                "question": "What is ICCL?",
+                "q_slug": "what-is-iccl",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "Indian Clearing Corporation Ltd (ICCL) is a settlement body regulated by SEBI. This is a clearing corporation to settle the trade.<br>Note: ICCL acts as legal counterparty, providing and maintaining the confidence in clearing and settlement of securities, hence mitigating counterparty risk."
+            },
+            {
+                "question": "I could not add ICCL as a beneficiary to my bank account. What can I do?",
+                "q_slug": "i-could-not-add-iccl-as-a-beneficiary-to-my-bank-account-what-can-i-do",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "After adding the beneficiary, activation takes a few hours. If you are having any trouble, get in touch with your bank."
+            },
+            {
+                "question": "How long does it take to increase my TPT limit to 10L?",
+                "q_slug": "how-long-does-it-take-to-increase-my-tpt-limit-to-10l",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "Generally, It takes 1 to 3 days to increase the TPT limit to 10L. However, it varies from bank to bank."
+            },
+            {
+                "question": "What if I could not pay?",
+                "q_slug": "what-if-i-could-not-pay",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "If you fail to pay, your deal sheet will be canceled. And later, when you reorder, there are chances that prices may increase, and you may end up paying more."
+            },
+            {
+                "question": "How long does it take to receive my deal sheet?",
+                "q_slug": "how-long-does-it-take-to-receive-my-deal-sheet",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "Upon execution of the order, a deal sheet is issued to the investor for all transactions, stating all the relevant information regarding the transaction which shall inter-alia include date and time of placing of the order, date and time of settlement of the order, details of counter-parties involved, quantity and amount transacted, as may be applicable."
+            },
+            {
+                "question": "When will my bond unit be credited?",
+                "q_slug": "when-will-my-bond-unit-be-credited",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "Once your order is confirmed, bond units will be credited to your Demat account on T+1 day, i.e., the next trading day."
+            },
+            {
+                "question": "Where do I find my UTR code?",
+                "q_slug": "where-do-i-find-my-utr-code",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "In Net banking, you need to download the statement to view the UTR code. You can also find the UTR code in acknowledgment given by your bank."
+            },
+            {
+                "question": "I have transferred my amount, and the deal is settled. Why can’t I see units in the Demat account?",
+                "q_slug": "i-have-transferred-my-amount-and-the-deal-is-settled-why-canot-i-see-units-in-the-demat-account",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "After the deal settlement, you must be able to see units in your Demat account within 24 hours. After 24 hours, if units are not reflected in your Demat account, please get a holding statement from your Demat Provider."
+            },
+            {
+                "question": "What is NSCCL?",
+                "q_slug": "what-is-nsccl",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "National Securities Clearing Corporation Limited (NSCCL) is a clearing and settlement agency appointed by SEBI. NSCCL acts as legal counterparty, providing and maintaining the confidence in clearing and settlement of securities, hence mitigating counterparty risk."
+            }
+        ]
+    },
+    {
+        "topic": "Pre Book Flow",
+        "t_slug": "pre-book-flow",
+        "qna": [
+            {
+                "question": "What is the benefit of pre-booking the order?",
+                "q_slug": "what-is-the-benefit-of-pre-booking",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "If you pre book the order, you can select your preferred settlement date and your RM will block the inventory accordingly. This will help you to have seamless purchase as per your convenient timeline."
+            },
+            {
+                "question": "How long does it take to get deal conformation for my pre-booked order?",
+                "q_slug": "time-taken-for-deal-conformation-via-pre-booked order",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "Your RM will get back to you before your chosen settlement date and accordingly will confirm the deal."
+            },
+            {
+                "question": "What is Razorpay virtual account?",
+                "q_slug": "what-is-razorpay-virtual-account",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "This is similar to a real bank account. GoldenPi will create a virtual account with Razorpay which you need to add as beneficiary in your KYCed bank account from where you can transfer funds via IMPS, NEFT, RTGS for your investment needs. The money will come to Razoroay and from there it will move to ICCL for settlement."
+            },
+            {
+                "question": "How long does it take to increase my TPT limit?",
+                "q_slug": "how-long-does-it-take-to-increase-my-TPT-limit",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "Generally it takes 24 hours, however depending on your bank it might take up to 48 hours as well."
+            }
+        ]
+    },
+    {
+        "topic": "About Sovereign Bonds",
+        "t_slug": "about-sovereign-bond",
+        "qna": [
+            {
+                "question": "What does one mean by Government security?",
+                "q_slug": "What-is-GSec",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "Government bonds/ security (G-Sec) means a security created and issued by the Central and State Governments for the purpose of raising a public loan or mainly for capital expenditure, financing a budget deficit, or infrastructure development as notified by the Government in the Official Gazette.<br><br>Government securities offer the benefits of safety, liquidity, and attractive returns to institutional or non-institutional investors, individuals, and non-individuals.<br><br>G-Secs are available to invest usually in a range from 91 days to 40 years."
+            },
+            {
+                "question": "What is the minimum investment in the government security bonds in 2026?",
+                "q_slug": "what-is-the-minimum-investment-in-the-government-security-bonds",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": " Investors can generally start with a minimum transaction amount of ₹10,000 in most Government Securities. This applies to: <br><br>Treasury Bills (T-Bills) <br><br>Dated Government Securities (long-term G-Secs) <br><br>State Development Loans (SDLs)"
+            },
+            {
+                "question": "Are Government bonds good investment?",
+                "q_slug": "Are-GSec-good-investment",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "Government bonds offer consistent revenue, can be pledged as security for a loan, and interest gained on this is not subjected to TDS and also is the safest investment as it is backed by the Government of India."
+            },
+            {
+                "question": "How to buy Government bonds through GoldenPi?",
+                "q_slug": "Buy-GSec-bonds",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "Investors can easily invest in Government bonds on GoldenPi in just two steps: <br>Step 1: Complete your KYC and ensure it is KRA validated.<br> Step 2: Place your order and transfer funds online directly to the clearing corporation’s settlement account.<br>Once the transaction is confirmed, the government bond units are credited to your Demat account on a T+2 settlement basis as per exchange guidelines"
+            },
+            {
+                "question": "Are Government bonds tax-free?",
+                "q_slug": "Are-GSec-tax-free",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "The interest earned by the G-Secs/SDLs is taxable and is taxed under the relevant tax slab of the bondholder as per the current tax norms.<br>Disclaimer: However request you to consult the tax consultant before investing.<br><br>For more details on taxation, please read <a href='https://goldenpi.com/faq/taxation-on-returns'>click here</a>"
+            },
+            {
+                "question": "Can NRI Invest in Government bonds?",
+                "q_slug": "NRI-can-invest",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "Non-Resident Indians (NRIs) and Overseas Citizens of India (OCI) are both eligible to subscribe to government bonds in the form of new or re-issuance when the securities are issued. The NRIs can invest in G-Secs through Non PIS NRO account which is non-repatriable in nature to buy G-Secs or SDLS. You can buy or sell government bonds in the secondary market. For buying and selling assistance you can contact your relationship manager at GoldenPi."
+            },
+            {
+                "question": "How to sell Government Bonds?",
+                "q_slug": "Sell-GSec-bonds",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "You can sell government bonds through the NDS-OM and cash segment of the exchange."
+            }
+        ]
+    },
+    {
+        "topic": "Fixed Deposit",
+        "t_slug": "fixed-deposit",
+        "qna": [
+            {
+                "question": "What is the minimum investment amount for a fixed deposit investment?",
+                "q_slug": "minimum-investment-amount-for-fd",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "Most banks and NBFCs require a minimum deposit of ₹1,000 to open a fixed deposit account. However, this amount may vary from one FD provider to another. It also depends on the FD scheme you choose."
+            },
+            {
+                "question": "Are FD investments in India taxable?",
+                "q_slug": "are-fd-investments-taxable",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "Yes, the interest from FDs is taxable as ‘Income from Other Sources’ in India. It is added to your total income and taxed at the applicable slab rate."
+            },
+            {
+                "question": "Is a digital FD a safe investment option in India?",
+                "q_slug": "is-digital-fd-safe-in-india",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "Yes, FD investments in India are generally considered safe. Moreover, fixed deposits through GoldenPi are also insured up to ₹5 lakh under the Deposit Insurance and Credit Guarantee Corporation (DICGC) scheme."
+            },
+            {
+                "question": "Can I withdraw the funds from my online FD investment account before maturity?",
+                "q_slug": "premature-withdrawal-of-fd",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "Yes, premature withdrawal is allowed for many FD schemes. However, you may have to pay a penalty for early withdrawal. Ensure that you check the fine print to understand these terms better."
+            },
+            {
+                "question": "How do I choose the right FD to invest in?",
+                "q_slug": "how-to-choose-best-fd",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "To find the better fixed deposit to invest, you can compare interest rates, payout options and the credibility of the provider."
+            },
+            {
+                "question": "Are senior citizens eligible for added FD benefits?",
+                "q_slug": "senior-citizen-fd-benefits",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "Yes, most FD schemes offer higher rates of interest for fixed deposits in India opened by senior citizens. You can check the rates online before investing your funds."
+            },
+            {
+                "question": "Can I open an FD online?",
+                "q_slug": "can-i-open-fd-online",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "Yes, many banks and digital platforms like GoldenPi allow you to invest in an FD online in just a few simple steps."
+            },
+            {
+                "question": "What is the maximum tenure of a fixed deposit investment?",
+                "q_slug": "maximum-tenure-of-fd",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "FD tenures generally range from 7 days to 10 years. The interest rate varies depending on the tenure you choose."
+            },
+            {
+                "question": "How is the interest on fixed deposits calculated?",
+                "q_slug": "fd-interest-calculation",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "Interest on FDs is calculated using the principal, interest rate, and FD tenure. Depending on the type of fixed deposit scheme, banks may use simple or compound interest methods to calculate the interest."
+            },
+            {
+                "question": "Is TDS applicable on FD interest?",
+                "q_slug": "tds-on-fd-interest",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "Yes, tax is deducted at source if the interest you earn from your FDs exceeds ₹40,000 (₹50,000 for senior citizens) in a financial year. To avoid this, you can submit Form 15G or 15H, as applicable."
+            },
+            {
+                "question": "Can I get regular payouts from my FD?",
+                "q_slug": "fd-regular-payout-options",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "Yes, many of the best FD investments in India offer the option to receive monthly, quarterly or annual interest payouts. You can choose this option if you want to earn steady additional income."
+            },
+            {
+                "question": "What is the difference between a cumulative and a non-cumulative FD?",
+                "q_slug": "cumulative-vs-non-cumulative-fd",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "In a cumulative fixed deposit, the interest is reinvested, compounded, and paid out only at maturity. However, in a non-cumulative FD, you can receive the interest at regular intervals (monthly, quarterly, etc.)."
+            },
+            {
+                "question": "Can I open more than one digital FD with GoldenPi?",
+                "q_slug": "multiple-digital-fds-goldenpi",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "Yes, with GoldenPi, you can compare different FD schemes and invest in the best fixed deposit investment plans in India from various providers. There is no limit on the number of FDs you can open."
+            },
+            {
+                "question": "Can NRIs invest in FDs through GoldenPi?",
+                "q_slug": "nri-investment-in-fd-goldenpi",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "GoldenPi currently caters primarily to resident Indian investors. If you are an NRI, you can consider investing in NRE or NRO FD schemes."
+            },
+            {
+                "question": "Are there any charges for opening a fixed deposit with GoldenPi?",
+                "q_slug": "charges-for-opening-fd-goldenpi",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "No, there are no charges for opening a fixed deposit account with any of our FD providers, whether it is a bank or an NBFC."
+            },
+            {
+                "question": "How to invest in FDs through GoldenPi?",
+                "q_slug": "how-to-invest-in-fd-goldenpi",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "You need to simply select your choice of FD, complete the KYC process, provide the required details and make the payment. You will receive the FD receipt on your registered email."
+            },
+            {
+                "question": "Why invest in Fixed Deposits via GoldenPi",
+                "q_slug": "invest-in-fixed-deposits-via-goldenpi",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "GoldenPi is a SEBI-registered debt broker and OBPP license holder. This credibility ensures your fixed deposit investments are secure. You can trust that our platform is built for safety, integrity and long-term trust."
+            },
+            {
+                "question": "Does GoldenPi offer customer support?",
+                "q_slug": "goldenpi-customer-support",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "Yes. Whether you are a beginner or an experienced investor, GoldenPi’s relationship managers are here to help you choose the best FD investment options in India. Get personalized guidance that ensures your investment journey remains smooth and seamless."
+            },
+            {
+                "question": "How can I submit Form 15G/H?",
+                "q_slug": "how-can-i-submit-form-15g-h",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "Form 15G (for individuals below 60) or Form 15H (for senior citizens) can be submitted either online (if the issuer offers the facility) or by physically submitting the signed form to the respective institution. This has to be submitted every year, beginning of FY."
+            },
+            {
+                "question": "What is the return range I can expect from the corporate fixed deposits in 2026?",
+                "q_slug": "what-is-the-return-range-i-can-expect-from-the-corporate-fixed-deposits",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "As of 2026, corporate fixed deposits have been offering returns in the range of 7.5% to 9.5% per annum, depending on the issuer. These are subject to change based on market conditions and issuer terms."
+            },
+            {
+                "question": "What does 'Insurance up to ₹5 lakh under DICGC' mean?",
+                "q_slug": "what-does-insurance-up-to-5-lakh-under-dicgc-mean",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "This means your deposits (like FDs) with a bank are insured up to ₹5 lakh by the Deposit Insurance and Credit Guarantee Corporation (DICGC), including principal and interest, in case the bank fails."
+            },
+            {
+                "question": "Who regulates Bank FDs and NBFC FDs?",
+                "q_slug": "who-regulates-bank-fds-and-nbfc-fds",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "Bank FDs are regulated by the Reserve Bank of India (RBI), while NBFC FDs are regulated by both the RBI and the Ministry of Corporate Affairs under specific RBI guidelines."
+            },
+            {
+                "question": "Where can I escalate an issue related to my FD investment?",
+                "q_slug": "where-can-i-escalate-an-issue-related-to-my-fd-investment",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "For issues related to FDs, you can first approach the institution’s customer support. If unresolved, escalate to the grievance redressal mechanism of the institution or relevant regulatory bodies like the RBI."
+            },
+            {
+                "question": "What happens if I become an NRI during the tenure of my FD? Do I need to close it?",
+                "q_slug": "what-happens-if-i-become-an-nri-during-the-tenure-of-my-fd",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "If your residential status changes to NRI during the FD tenure, you should inform the bank/NBFC. Some institutions may require premature closure or conversion of the FD to an NRO/NRE deposit, depending on their policy."
+            },
+            {
+                "question": "What is a Tax Saver FD?",
+                "q_slug": "what-is-a-tax-saver-fd",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "A Tax Saver Fixed Deposit is a type of FD with a 5-year lock-in period that qualifies for tax deduction under Section 80C of the Income Tax Act, up to ₹1.5 lakh per financial year."
+            },
+            {
+                "question": "I have already completed KYC with GoldenPi and invest in bonds. Why do I need to do KYC again?",
+                "q_slug": "i-have-completed-kyc-with-goldenpi-and-invest-in-bonds",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "While GoldenPi facilitates investments, each issuer (especially for FDs) may require a separate KYC process as per their regulatory requirements. This is mandated by the respective bank/NBFC."
+            },
+            {
+                "question": "Do I need to complete KYC separately with each bank?",
+                "q_slug": "do-i-need-to-complete-kyc-separately-with-each-bank",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "Yes, currently each bank or NBFC typically requires its own KYC, even if you’ve completed KYC elsewhere. This is to comply with their internal policies and regulatory norms."
+            }
+        ]
+    },
+    {
+        "topic": "Sovereign Gold Bonds",
+        "t_slug": "sgb",
+        "qna": [
+            {
+                "question": "What are Sovereign Gold Bonds?",
+                "q_slug": "what-are-sgb",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "Sovereign Gold Bonds are government securities denominated in grams of gold that are issued by the Reserve Bank of India (RBI) on behalf of the government. These bonds offer an alternative to holding physical gold by allowing investors to buy and hold gold in a digital form."
+            },
+            {
+                "question": "What are the benefits of investing in SGB over physical gold?",
+                "q_slug": "what-are-the-benefits-of-investing-in-sgb-over-physical-gold",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "SGBs offer several benefits over physical gold, such as no storage cost, no making charges, and no purity issues. Additionally, SGBs offer a fixed interest rate of 2.5% per annum on the initial investment amount, providing an additional source of income for investors."
+            },
+            {
+                "question": "Who is eligible to invest in the SGBS?",
+                "q_slug": "who-is-eligible-to-invest-in-the-sgbs",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "Person’s resident & Citizen of India are eligible to invest in SGB. Eligible investors include individuals, HUFS, trusts, universities, charitable institutions, etc."
+            },
+            {
+                "question": "Are there any risks in investing in SGBs?",
+                "q_slug": "are-there-any-risks-in-investing-in-sgbs",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "There may be a risk of capital loss if the market price of gold declines. However, the investor does not lose in terms of the units of gold which he has paid for."
+            },
+            {
+                "question": "What is the minimum and maximum investment in Sovereign Gold Bonds?",
+                "q_slug": "what-is-the-minimum-and-maximum-investment-in-sgb",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "The minimum investment in Sovereign Gold Bonds is 1 gram of gold, and the maximum investment limit for individuals and Hindu Undivided Families (HUFs) is 4 kg per financial year. For trusts and similar entities, the maximum investment limit is 20 kg per fiscal year."
+            },
+            {
+                "question": "What is the tenure of Sovereign Gold Bonds?",
+                "q_slug": "what-is-the-tenure-of-sgb",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "The tenure of Sovereign Gold Bonds is 8 years, but investors have the option to exit after 5 year. The bonds are also tradable on stock exchanges, allowing investors to exit before maturity."
+            },
+            {
+                "question": "How are the interest payments and capital gains on Sovereign Gold Bonds taxed?",
+                "q_slug": "how-are-the-interest-payments-and-capital-gains-on-sgb-taxed",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "Interest on Sovereign Gold Bonds is taxable as per the investor's income tax slab rate, while capital gains arising from redemption or sale of the bonds are exempt from tax. However, if the bonds are sold before maturity, the capital gains will be taxed based on the investor's holding period."
+            },
+            {
+                "question": "Can SGBs be traded on the stock exchange?",
+                "q_slug": "can-sgbs-be-traded-on-the-stock-exchange",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "Yes, SGBs can be traded on the stock exchange. The bonds are listed on the National Stock Exchange of India Ltd. (NSE) and the Bombay Stock Exchange Ltd. (BSE) within a few days of issuance."
+            },
+            {
+                "question": "Is there any tax on the maturity amount of SGBs?",
+                "q_slug": "is-there-any-tax-on-the-maturity-amount-of-sgbs",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "No, there is no tax on the maturity amount of SGBs. The redemption proceeds are exempt from capital gains tax, making them a tax-efficient investment option."
+            },
+            {
+                "question": "Is there any tax on the capital gains earned from selling SGBs?",
+                "q_slug": "is-there-any-tax-on-the-capital-gains-earned-from-selling-sgbs",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "Yes, capital gains earned from selling SGBs are taxable as per the investor's income tax slab rate. If the bonds are sold before the completion of the minimum holding period of 8 years, the capital gains will be treated as short-term capital gains and taxed accordingly. If the bonds are sold after the completion of the minimum holding period, the capital gains will be treated as long-term capital gains and taxed accordingly."
+            },
+            {
+                "question": "Is there any tax on the interest earned on SGBs?",
+                "q_slug": "is-there-any-tax-on-the-interest-earned-on-sgbs",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "Yes, the interest earned on SGBs is taxable as per the investor's income tax slab rate. The tax is deducted at source (TDS) at the time of interest payment."
+            }
+        ]
+    },
+    {
+        "topic": "Capital Gain 54EC Bonds",
+        "t_slug": "capital-gain-54ec-bonds",
+        "qna": [
+            {
+                "question": "Who can invest in 54EC bonds?",
+                "q_slug": "who-can-invest-in-54ec-bonds",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "54EC bonds can be invested in by Individuals, HUFs, Companies, Firms, and Trusts. However, NRIs and foreign investors are generally not eligible unless explicitly permitted in the bond’s offer document."
+            },
+            {
+                "question": "How much can I invest in 54EC bonds?",
+                "q_slug": "how-much-can-i-invest-in-54ec-bonds",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "The maximum investment limit in 54EC bonds is ₹50 lakh in a financial year."
+            },
+            {
+                "question": "What is the lock-in period for 54EC bonds?",
+                "q_slug": "what-is-the-lock-in-period-for-54ec-bonds",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "The lock-in period for 54EC bonds is 5 years. This means that you cannot sell the bonds before the expiry of the lock-in period."
+            },
+            {
+                "question": "Are there any limits on the amount that can be invested in Capital Gain (54EC) Bonds?",
+                "q_slug": "are-there-any-limits-on-the-amount-that-can-be-invested-in-capital-gain-bonds",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "The maximum limit for investing in 54EC bonds is Rs. 50,00,000. The eligible bonds under Section 54EC are REC (Rural Electrification Corporation Ltd), PFC (Power Finance Corporation Ltd), NHAI (National Highways Authority of India) and IRFC (Indian Railways Finance Corporation Limited)."
+            },
+            {
+                "question": "Can Capital Gain (54EC) Bonds be used to offset long-term capital gains tax?",
+                "q_slug": "can-capital-gain-bonds-be-used-to-offset-long-term-capital-gains tax",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "Yes! As per the Section 54EC of the Income Tax Act, if an investor earns profits from selling a long-term capital asset such as immovable property and invests it in long-term capital gain bonds within the 6 months from the date of sale, the capital gains qualify for tax exemption.<br>One must remember though, that interest earned from capital gains bonds is added to your annual income and taxed as per your marginal income tax slab rate."
+            },
+            {
+                "question": "Is it a good idea to invest in 54EC bonds?",
+                "q_slug": "is-it-a-good-idea-to-invest-in-54ec-bonds",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "Whether or not it is a good idea to invest in 54EC bonds depends on your individual circumstances and investment goals. If you are looking for a tax-efficient way to invest in fixed-income securities, then 54EC bonds may be a good option for you. However, you should carefully consider the risks associated with 54EC bonds before making an investment decision."
+            }
+        ]
+    },
+    {
+        "topic": "Referral Program",
+        "t_slug": "referral-program",
+        "qna": [
+            {
+                "question": "What is the GoldenPi referral program?",
+                "q_slug": "what-is-the-goldenpi-referral-program",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "The “GoldenPi Referral” program is an exciting opportunity for our valued customers to earn rewards by inviting their friends and family to invest in bonds through GoldenPi. When you refer someone using your unique referral link and they successfully invest in bonds, you earn 1% of their investment amount, up to ₹10,000 per friend (max ₹2,000 per investment)<br><br>This program is designed not only to help you grow your investment network but also to maximize your earnings and benefits through a secure and stable online platform. Share the advantages of bond investment with those you care about and enjoy the rewards together!"
+            },
+            {
+                "question": "How can I refer someone?",
+                "q_slug": "how-can-i-refer-someone",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "<ul><li>Log in to your account on the platform offering the referral program. Navigate to the 'Referral program page', where you'll find your unique referral link.</li><li>Copy the referral link and share it with the person you want to refer. You can send it via email, text message, or through social media platforms like Facebook, Twitter, or LinkedIn.</li><li>When your friend clicks on your referral link, they will be directed to the signup page. Encourage them to complete the registration process using the link provided to ensure you receive the reward points.</li><li>Once your friend successfully signs up and meets the necessary referral reward criteria, the reward points are credited within 3 days.</li><li>You can accumulate these points and redeem them for various rewards available on the platform, such as discounts, gift cards, or other special offers.</li></ul>"
+            },
+            {
+                "question": "Who is a referee?",
+                "q_slug": "who-is-a-referee",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "A referee is a new user who signs up on GoldenPi using your unique referral link/code."
+            },
+            {
+                "question": "Who can I invite to join GoldenPi?",
+                "q_slug": "who-can-i-invite-to-join-goldenpi",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "You can refer any friend, family member, or colleague who has not yet registered on GoldenPi. Simply share your unique referral link/code."
+            },
+            {
+                "question": "Is there a limit to how many people I can refer?",
+                "q_slug": "is-there-a-limit-to-how-many-people-i-can-refer",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "You can refer as many people as you like, but you will earn referral rewards for investments made by the first 50 referees."
+            },
+            {
+                "question": "Can I earn referral rewards even if I haven’t invested on GoldenPi?",
+                "q_slug": "can-i-earn-referral-rewards-even-if-i-havent-invested",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "Yes. As long as you are a KYC-verified user , you can earn referral rewards even if you haven’t invested in any bonds yourself."
+            },
+            {
+                "question": "Do referral rewards apply to all products on the GoldenPi platform?",
+                "q_slug": "do-referral-rewards-apply-to-all-products-on-goldenpi",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "Referral rewards apply only to investments made in secondary bonds. Investments in Fixed Deposits (FDs) or NCD IPOs are not eligible for referral rewards."
+            },
+            {
+                "question": "Which types of bond investments are eligible for referral reward?",
+                "q_slug": "which-types-of-bond-investments-are-eligible-for-referral-reward",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "You will earn a referral reward when your referee invests 1 Lakh or more in any secondary bond with a remaining tenure of more than 12 months."
+            },
+            {
+                "question": "When do I become eligible to receive a referral reward?",
+                "q_slug": "when-do-i-become-eligible-to-receive-a-referral-reward",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "You become eligible once:<ul><li> Your referee registers using your referral link</li><li> Makes a secondary bond investment of ₹1 Lakh or more with a remaining tenure greater than 12 months within 90 days of registration</li>"
+            },
+            {
+                "question": "How much can I earn per referral?",
+                "q_slug": "how-much-can-i-earn-per-referral",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "For every person you refer who successfully signs up using your unique referral link and meets the required conditions, you can earn 1% of your friend’s total investment amount up to ₹2,000, with a maximum reward of ₹10,000 per referral.<br><br>The referral rewards are applicable only when the referred client follows the criteria mentioned:<ul><li>Investment in secondary market bonds with a minimum remaining tenure of 365 days</li><li>Each transaction of a minimum ₹1 lakh in face value</li><li>The transaction should be within 90 days of signup</li>"
+            },
+            {
+                "question": "How much can I earn through the referral program?",
+                "q_slug": "how-much-can-i-earn-through-the-referral-program",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "You can earn 1% of your referee’s investment amount, subject to the following caps:<ul><li> Maximum amount per investment: ₹2,000</li> <li>Maximum amount per referee: ₹10,000</li><li> Total earning limit: ₹5,00,000 (applicable for the first 50 referees only)</li></ul><br>Note: This referral offer is valid until 30th September, 2026."
+            },
+            {
+                "question": "When am I eligible to earn the referral rewards?",
+                "q_slug": "when-am-i-eligible-to-earn-the-referral-rewards",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "Once the referee successfully makes their investments within the stipulated 90-day period, you become eligible for the referral rewards. This eligibility is contingent upon meeting all the platform’s criteria, ensuring a legitimate successful transaction and referral."
+            },
+            {
+                "question": "How can I claim the reward? How long will it take to process my Reward?",
+                "q_slug": "how-can-i-claim-the-reward-how-long-will-it-take-to-process-my-reward",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "<ul><li>Click on the 'Redeem' button associated with the reward you wish to claim. This action initiates a request for the reward.</li> <li>Once your request is received, it will be processed by the Ops team. The processing time may vary depending on factors such as the volume of requests and the complexity of verification procedures.</li> <li>Rewards are typically transferred during the first week of next month. This means that if your request is approved, you can expect to receive your reward during this timeframe.</li> <li>Once your reward has been processed and transferred, you may receive a notification or confirmation from the company. This notification will inform you that your reward has been successfully claimed and transferred to your account.</li></ul>"
+            },
+            {
+                "question": "Where can I find the detailed referral terms and conditions?",
+                "q_slug": "where-can-i-find-the-detailed-referral-terms-and-conditions",
+                "meta_tags": "",
+                "meta_desc": "",
+                "answer": "Please refer to the <a href='https://s3.ap-south-1.amazonaws.com/static.webhost.goldenpi/Referral/TNC+Referral+Program+04032025.pdf' target='_blank' download rel='noopener noreferrer'>General Terms & Conditions</a> for complete program details."
+            }
+        ]
+    },
+    {
+        "topic": "Form 121",
+        "t_slug": "form-121",
+        "qna": [
+            {
+                "question": "What is Form 121?",
+                "q_slug": "what-is-form-121",
+                "meta_tags": "Form 121",
+                "meta_desc": "",
+                "answer": "When you earn interest from bonds, the company paying you is required by law to deduct TDS (Tax Deducted at Source) before crediting your account. This means you get less money than you should — and then have to claim it back when filing your taxes.<br><br>Form 121 is a simple declaration you submit to the bond issuer that says: \"My total income is below the taxable limit — please don't deduct TDS on my interest.\" Once filed, the bond issuer stops deducting TDS on your future interest payouts. You keep your full returns, without waiting for a tax refund."
+            },
+            {
+                "question": "Why does this matter for you?",
+                "q_slug": "why-does-this-matter-for-you",
+                "meta_tags": "Form 121",
+                "meta_desc": "",
+                "answer": "Say you invest ₹1,00,000 in a bond at 10% interest. That’s ₹10,000 in annual interest.<br><br>Without Form 121, the bond issuer deducts 10% TDS — you only receive ₹9,000. With Form 121 filed, you receive the full ₹10,000.<br><br>That difference compounds over time. Across multiple bonds over multiple years, it adds up to real money sitting in your pocket instead of waiting in a tax refund cycle."
+            },
+            {
+                "question": "Who should file it?",
+                "q_slug": "who-should-file-it",
+                "meta_tags": "Form 121",
+                "meta_desc": "",
+                "answer": "Form 121 is most useful if:<br><br><ul><li>Your total annual income is below ₹2.5 lakh (basic exemption limit)</li><li>You fall under a lower tax slab and don't want TDS deducted upfront</li><li>You prefer to manage your tax liability at filing time rather than through automatic deductions</li></ul><br>Even if your income is above the exemption limit, filing Form 121 prevents unnecessary upfront deduction and improves your cash flow through the year."
+            },
+            {
+                "question": "Is it complicated?",
+                "q_slug": "is-it-complicated",
+                "meta_tags": "Form 121",
+                "meta_desc": "",
+                "answer": "Not at all. GoldenPi pre-fills most of the form using your KYC details — your name, PAN, address, and contact information are already there. You only need to confirm a few income details and give your consent.<br><br>There are no physical documents to sign, no trips to an office, and no back-and-forth with the Bond Issuer. GoldenPi submits the form on your behalf."
+            },
+            {
+                "question": "A few things to know",
+                "q_slug": "a-few-things-to-know",
+                "meta_tags": "Form 121",
+                "meta_desc": "",
+                "answer": "Filing Form 121 does not guarantee zero TDS. The Bond Issuer makes the final call on whether to accept and process your declaration. GoldenPi collects and submits the form on your behalf but does not receive separate confirmation of its acceptance.<br><br>Form 121 also needs to be re-filed every financial year — it doesn't carry over automatically. GoldenPi will remind you before the March 31st deadline each year."
+            },
+            {
+                "question": "Ready to invest and file?",
+                "q_slug": "ready-to-invest-and-file",
+                "meta_tags": "Form 121",
+                "meta_desc": "",
+                "answer": "Browse bonds on GoldenPi, make your first investment, and file Form 121 right here — all in one place."
+            }
+        ]
+    }
+]
