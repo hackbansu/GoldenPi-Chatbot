@@ -262,6 +262,10 @@ async def test_get_bond_details_full_response():
 
     assert result.instrument.gpiId == "GPID107017"
     assert result.instrument.isin == "INE08XP07480"
+    assert (
+        result.instrument.url
+        == "https://goldenpi.com/bonds/INE08XP07480/akara-capital"
+    )
     assert result.issuer is not None
     assert result.issuer.name == "Akara Capital Advisors Private Limited"
     assert result.issuer.industryCateg == "NBFC Corporate"
@@ -272,9 +276,17 @@ async def test_get_bond_details_full_response():
     assert result.similarBonds is not None
     assert len(result.similarBonds) == 1
     assert result.similarBonds[0].gpiId == "GPID999999"
+    assert (
+        result.similarBonds[0].url
+        == "https://goldenpi.com/bonds/INE9999999999/similar-akara-bond"
+    )
     assert result.bondsBySameIssuer is not None
     assert len(result.bondsBySameIssuer) == 1
     assert result.bondsBySameIssuer[0].gpiId == "GPID888888"
+    assert (
+        result.bondsBySameIssuer[0].url
+        == "https://goldenpi.com/bonds/INE8888888888/other-akara-bond"
+    )
 
     # Verify payloads
     overview_payload = overview_route.calls.last.request.content

@@ -150,6 +150,10 @@ class Bond(BaseModel):
         None, description="Discount slab details, if any."
     )
 
+    url: str | None = Field(
+        None, description="Canonical GoldenPi bond page URL."
+    )
+
 
 class ListBondsResponse(BaseModel):
     """Response from the ``goldenpi_list_bonds`` tool."""
@@ -311,6 +315,9 @@ class SimilarBond(BaseModel):
     tenureDays: int | None = Field(None, description="Tenure in days.")
     tenureSlabs: list[TenureSlab] | None = Field(None, description="Tenure slabs.")
     discountSlabs: Any | None = Field(None, description="Discount slabs, if any.")
+    url: str | None = Field(
+        None, description="Canonical GoldenPi bond page URL."
+    )
 
 
 class RepaymentDetails(BaseModel):

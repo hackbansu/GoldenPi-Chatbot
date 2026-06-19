@@ -5,6 +5,13 @@ from __future__ import annotations
 from typing import Any
 
 from .constants import api as API
+from .urls import build_bond_url
+
+
+def _enrich_bond_urls(bonds: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    for bond in bonds:
+        bond["url"] = build_bond_url(bond)
+    return bonds
 
 
 def normalize_list_response(response: dict[str, Any], limit: int) -> dict[str, Any]:
@@ -21,7 +28,7 @@ def normalize_list_response(response: dict[str, Any], limit: int) -> dict[str, A
         API.TOTAL_COUNT: total_count,
         API.FILTERED_COUNT: filtered_count,
         API.HAS_MORE: len(inst_list) >= limit,
-        API.BONDS: inst_list,
+        API.BONDS: _enrich_bond_urls(inst_list),
     }
 
 
@@ -39,28 +46,21 @@ def normalize_search_response(response: dict[str, Any], limit: int) -> dict[str,
         bonds = data.get(API.BONDS, [])
         count = data.get(API.COUNT, len(bonds))
         has_more = data.get(API.HAS_MORE, len(bonds) >= limit)
-        return {
-            API.COUNT: count,
-            API.HAS_MORE: has_more,
-            API.BONDS: bonds,
-        }
-
-    if isinstance(data, list):
-        results = data
+    elif isinstance(data, list):
+        bonds = data
+        count = len(bonds)
+        has_more = len(bonds) >= limit
     elif API.BONDS in response:
         bonds = response.get(API.BONDS, [])
         count = response.get(API.COUNT, len(bonds))
         has_more = response.get(API.HAS_MORE, len(bonds) >= limit)
-        return {
-            API.COUNT: count,
-            API.HAS_MORE: has_more,
-            API.BONDS: bonds,
-        }
     else:
-        results = []
+        bonds = []
+        count = 0
+        has_more = False
 
     return {
-        API.COUNT: len(results),
-        API.HAS_MORE: len(results) >= limit,
-        API.BONDS: results,
+        API.COUNT: count,
+        API.HAS_MORE: has_more,
+        API.BONDS: _enrich_bond_urls(bonds),
     }

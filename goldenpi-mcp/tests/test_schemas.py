@@ -114,6 +114,7 @@ def search_tool_response() -> dict[str, Any]:
                 "callOrPutOption": "CALL",
                 "sortedCreditRating": [{"ICRA": "A"}],
                 "resultType": "instrument",
+                "url": "https://goldenpi.com/bonds/INE101Q07BZ6/muthoot-mcred",
             },
             {
                 "gpiId": "GPID107284",
@@ -133,6 +134,7 @@ def search_tool_response() -> dict[str, Any]:
                 "callOrPutOption": "CALL",
                 "sortedCreditRating": [{"CRISIL": "AA-"}],
                 "resultType": "instrument",
+                "url": "https://goldenpi.com/bonds/INE549K08590/muthoot-fincorp-limited",
             },
         ],
     }
@@ -152,6 +154,10 @@ def test_list_response_normalization_and_schema(list_api_response: dict[str, Any
     assert parsed.bonds[0].gpiId == "GPID107017"
     assert parsed.bonds[0].tenureSlabs is not None
     assert len(parsed.bonds[0].tenureSlabs) == 1
+    assert (
+        parsed.bonds[0].url
+        == "https://goldenpi.com/bonds/INE08XP07480/akara-capital"
+    )
 
 
 def test_search_response_top_level_schema(search_tool_response: dict[str, Any]):
@@ -162,13 +168,25 @@ def test_search_response_top_level_schema(search_tool_response: dict[str, Any]):
     assert len(parsed.bonds) == 2
     assert parsed.bonds[0].gpiId == "GPID107037"
     assert parsed.bonds[0].sortedCreditRating[0].model_extra == {"ICRA": "A"}
+    assert (
+        parsed.bonds[0].url
+        == "https://goldenpi.com/bonds/INE101Q07BZ6/muthoot-mcred"
+    )
+    assert (
+        parsed.bonds[1].url
+        == "https://goldenpi.com/bonds/INE549K08590/muthoot-fincorp-limited"
+    )
 
 
 def test_search_normalization_handles_data_list():
     raw = {"meta": {"status": "success"}, "data": [{"gpiId": "GPID1", "name": "Test"}]}
     normalized = normalize_search_response(raw, limit=10)
 
-    assert normalized == {"count": 1, "hasMore": False, "bonds": [{"gpiId": "GPID1", "name": "Test"}]}
+    assert normalized == {
+        "count": 1,
+        "hasMore": False,
+        "bonds": [{"gpiId": "GPID1", "name": "Test", "url": None}],
+    }
     SearchBondsResponse.model_validate(normalized)
 
 

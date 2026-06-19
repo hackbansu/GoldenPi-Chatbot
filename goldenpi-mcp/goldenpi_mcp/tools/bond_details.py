@@ -18,6 +18,7 @@ from ..schemas import (
     ResearchData,
     SimilarBond,
 )
+from ..urls import build_bond_url
 from ._shared import api_client, handle_goldenpi_error
 from . import mcp
 
@@ -118,7 +119,9 @@ def _flatten_similar_bonds(data: dict[str, Any] | None) -> list[SimilarBond]:
     result: list[SimilarBond] = []
     for value in data.values():
         if isinstance(value, list):
-            result.extend(SimilarBond.model_validate(item) for item in value)
+            for item in value:
+                item["url"] = build_bond_url(item)
+                result.append(SimilarBond.model_validate(item))
     return result
 
 
@@ -236,6 +239,7 @@ async def goldenpi_get_bond_details(
             API.BONDS_OVERVIEW_PATH, _overview_payload(identifier)
         )
         overview_data = overview_response.get(API.DATA, {}) or {}
+        overview_data["url"] = build_bond_url(overview_data)
         instrument = Bond.model_validate(overview_data)
 
         # Optional calls should not fail the whole tool if one is unavailable.
@@ -288,12 +292,12 @@ async def goldenpi_get_bond_details(
                         API.BONDS_LIST_PATH,
                         _same_issuer_payload(issuer_id, max_same_issuer_bonds),
                     )
-                    bonds_by_same_issuer = [
-                        Bond.model_validate(item)
-                        for item in list_response.get(API.DATA, {}).get(
-                            API.INST_LIST, []
-                        )
-                    ]
+                    bonds_by_same_issuer = []
+                    for item in list_response.get(API.DATA, {}).get(
+                        API.INST_LIST, []
+                    ):
+                        item["url"] = build_bond_url(item)
+                        bonds_by_same_issuer.append(Bond.model_validate(item))
             except GoldenPiError:
                 pass
 
