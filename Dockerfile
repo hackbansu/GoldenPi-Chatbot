@@ -20,8 +20,10 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     build-essential \
     && rm -rf /var/lib/apt/lists/*
 
-# Install Python deps
+# Install Python deps. The local goldenpi-mcp package must be copied first
+# because backend/requirements.txt installs it in editable mode.
 COPY backend/requirements.txt ./backend/requirements.txt
+COPY goldenpi-mcp ./goldenpi-mcp
 RUN pip install --no-cache-dir -r backend/requirements.txt
 
 # Copy backend code
@@ -37,5 +39,5 @@ ENV APP_PORT=8000
 
 EXPOSE 8000
 
-# Start command: the committed ChromaDB index is copied in above.
-CMD ["uvicorn", "backend.src.api.main:app", "--host", "0.0.0.0", "--port", "${PORT:-8000}"]
+# Start command: the backend starts the local MCP server in stdio mode.
+CMD ["sh", "-c", "uvicorn backend.src.api.main:app --host 0.0.0.0 --port ${PORT:-8000}"]

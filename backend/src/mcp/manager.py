@@ -3,12 +3,14 @@
 from __future__ import annotations
 
 import asyncio
+import os
 from contextlib import AbstractAsyncContextManager
 from typing import Any
 
 from langchain_core.tools import StructuredTool
 from mcp import ClientSession
 from mcp.client.sse import sse_client
+from mcp.client.stdio import StdioServerParameters, stdio_client
 
 from ..config import settings
 from ..logging_config import get_logger
@@ -28,29 +30,41 @@ def _wrap_with_timeout(method, timeout: float):
 
 
 class MCPClientManager:
-    """Manages a single long-lived MCP SSE session and cached tools."""
+    """Manages a single long-lived MCP session (SSE or stdio) and cached tools."""
 
     def __init__(self) -> None:
         self._session: ClientSession | None = None
         self._tools: list[StructuredTool] = []
-        self._sse_cm: AbstractAsyncContextManager | None = None
+        self._transport_cm: AbstractAsyncContextManager | None = None
         self._session_cm: AbstractAsyncContextManager | None = None
 
     async def connect(self, allowed_tools: set[str] | None = None) -> None:
-        """Open the SSE connection, initialize the session, and load tools.
+        """Open the transport, initialize the session, and load tools.
 
         Raises an exception if the connection or tool loading fails, causing
         the application to exit during startup.
         """
-        url = settings.mcp_server_url
+        mode = settings.mcp_server_mode
         connect_timeout = settings.mcp_connect_timeout
         call_timeout = settings.mcp_call_timeout
 
-        logger.info("Connecting to MCP server at %s", url)
-
         try:
-            self._sse_cm = sse_client(url=url, timeout=connect_timeout)
-            read, write = await self._sse_cm.__aenter__()
+            if mode == "stdio":
+                command = [part.strip() for part in settings.mcp_server_command.split(",") if part.strip()]
+                logger.info("Starting local MCP subprocess: %s", " ".join(command))
+                self._transport_cm = stdio_client(
+                    StdioServerParameters(
+                        command=command[0],
+                        args=command[1:],
+                        env=os.environ.copy(),
+                    )
+                )
+            else:
+                url = settings.mcp_server_url
+                logger.info("Connecting to remote MCP server at %s", url)
+                self._transport_cm = sse_client(url=url, timeout=connect_timeout)
+
+            read, write = await self._transport_cm.__aenter__()
 
             self._session_cm = ClientSession(read, write)
             self._session = await self._session_cm.__aenter__()
@@ -81,7 +95,7 @@ class MCPClientManager:
             raise
 
     async def disconnect(self) -> None:
-        """Close the session and SSE transport."""
+        """Close the session and transport."""
         logger.info("Disconnecting from MCP server")
 
         if self._session_cm is not None:
@@ -93,13 +107,13 @@ class MCPClientManager:
                 self._session_cm = None
                 self._session = None
 
-        if self._sse_cm is not None:
+        if self._transport_cm is not None:
             try:
-                await self._sse_cm.__aexit__(None, None, None)
+                await self._transport_cm.__aexit__(None, None, None)
             except Exception as exc:
-                logger.warning("Error closing MCP SSE transport: %s", exc)
+                logger.warning("Error closing MCP transport: %s", exc)
             finally:
-                self._sse_cm = None
+                self._transport_cm = None
 
         self._tools = []
 

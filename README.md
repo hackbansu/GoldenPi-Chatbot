@@ -5,7 +5,7 @@ A conversational RAG system for GoldenPi FAQs, built with Python, LangChain, Fas
 ## Features
 
 - **FAQ RAG**: Retrieves answers from GoldenPi FAQ JSON files and surfaces FAQ page links when relevant.
-- **Live bond data**: Connects to the GoldenPi MCP server over SSE to list, search, and get bond details.
+- **Live bond data**: Spawns the GoldenPi MCP server as a local subprocess (stdio transport) to list, search, and get bond details.
 - **Multi-turn memory**: Server-side session memory with 1-hour TTL and anaphora resolution (e.g., "tell me more about the first one").
 - **Streaming UI**: React frontend streams tokens and progress indicators from FastAPI.
 - **Extensible vector store**: ChromaDB by default; abstraction allows swapping to Pinecone/Qdrant later.
@@ -14,22 +14,22 @@ A conversational RAG system for GoldenPi FAQs, built with Python, LangChain, Fas
 
 ```
 React Frontend  --SSE-->  FastAPI Backend
-                               |
-                +--------------+-------------+
-                |                            |
-          FAQ RAG Chain              LangGraph Agent
-          (ChromaDB)                 (FAQ retriever +
-                |                     MCP bond tools)
-                |                            |
-         OpenAI Embeddings           GoldenPi MCP Server
-         + LLM                        (remote SSE)
+                                |
+                 +--------------+-------------+
+                 |                            |
+           FAQ RAG Chain              LangGraph Agent
+           (ChromaDB)                 (FAQ retriever +
+                 |                     MCP bond tools)
+                 |                            |
+          OpenAI Embeddings        Local GoldenPi MCP Server
+          + LLM                        (stdio subprocess)
 ```
 
 ## Tech stack
 
 - **Backend**: FastAPI, LangChain, LangGraph, OpenAI, ChromaDB
 - **Frontend**: React, Vite, TypeScript
-- **MCP**: Official `mcp` Python SDK, SSE transport
+- **MCP**: Official `mcp` Python SDK, stdio transport (local subprocess)
 - **Deployment**: Render.com (single Web Service)
 
 ## Local development
@@ -53,7 +53,6 @@ source .venv/bin/activate  # On Windows: .venv\Scripts\activate
 
 ```bash
 pip install -r backend/requirements.txt
-pip install -e ./goldenpi-mcp
 ```
 
 ### 4. Build the FAQ vector index
@@ -66,27 +65,13 @@ This reads `data/raw/*.json`, embeds the Q&A pairs with OpenAI, and stores them 
 
 The generated index is committed to the repository, so you only need to rerun this command when the FAQ data changes.
 
-### 5. Start the MCP server locally (optional but recommended)
-
-The remote MCP server (`https://goldenpi-mcp.onrender.com/sse`) can be slow to cold-start. For faster local development, run the MCP server included in this repo:
-
-```bash
-python -m goldenpi_mcp.server --transport sse --host 127.0.0.1 --port 8080
-```
-
-Then set the backend to connect to it:
-
-```bash
-export MCP_SERVER_URL=http://127.0.0.1:8080/sse
-```
-
-### 6. Start the backend
+### 5. Start the backend
 
 ```bash
 uvicorn backend.src.api.main:app --reload --host 0.0.0.0 --port 8000
 ```
 
-The backend connects to the MCP server and loads the bond tools **during startup**. If the MCP server is unreachable, the application exits immediately.
+The backend spawns the local GoldenPi MCP server as a stdio subprocess and loads the bond tools **during startup**. If the MCP subprocess fails to start, the application exits immediately.
 
 Test the health endpoint:
 
@@ -94,7 +79,7 @@ Test the health endpoint:
 curl http://localhost:8000/health
 ```
 
-### 7. Start the frontend
+### 6. Start the frontend
 
 In a new terminal:
 
@@ -130,7 +115,7 @@ goldenpi-faq-rag/
 │   │   ├── config.py         # Pydantic settings
 │   │   ├── embeddings/       # Embedding model factory
 │   │   ├── ingestion/        # FAQ JSON loader
-│   │   ├── mcp/              # MCP SSE adapter and tool wrappers
+│   │   ├── mcp/              # MCP client manager and tool wrappers
 │   │   ├── retrieval/        # RAG chain and prompts
 │   │   └── vectorstore/      # ChromaDB + abstraction
 │   ├── scripts/
@@ -144,7 +129,7 @@ goldenpi-faq-rag/
 ├── data/
 │   ├── raw/                  # FAQ JSON files
 │   └── processed/            # ChromaDB index
-├── goldenpi-mcp/             # Existing MCP server (used remotely)
+├── goldenpi-mcp/             # Local GoldenPi MCP server (stdio subprocess)
 ├── Dockerfile
 ├── render.yaml
 └── .env.example
@@ -157,7 +142,9 @@ goldenpi-faq-rag/
 | `OPENAI_API_KEY` | OpenAI API key | required |
 | `OPENAI_MODEL` | Chat model | `gpt-4o-mini` |
 | `OPENAI_EMBEDDING_MODEL` | Embedding model | `text-embedding-3-small` |
-| `MCP_SERVER_URL` | GoldenPi MCP server SSE URL | `https://goldenpi-mcp.onrender.com/sse` |
+| `MCP_SERVER_MODE` | MCP transport mode: `stdio` (local) or `sse` (remote) | `stdio` |
+| `MCP_SERVER_COMMAND` | Command to spawn local MCP server (comma-separated) | `python,-m,goldenpi_mcp.server,--transport,stdio` |
+| `MCP_SERVER_URL` | Remote MCP server SSE URL (used only when `MCP_SERVER_MODE=sse`) | `https://goldenpi-mcp-server.com/sse` |
 | `RETRIEVER_K` | Number of FAQ chunks to retrieve | `5` |
 | `SESSION_TTL_SECONDS` | Session memory TTL | `3600` |
 | `SESSION_MAX_HISTORY` | Max conversation turns kept in memory | `5` |
@@ -268,10 +255,9 @@ python -m backend.scripts.build_index
 
 ### MCP server connection fails
 
-- Verify `MCP_SERVER_URL` is correct.
-- Ensure the remote MCP server is running and accessible (free Render tier may take 30–60s to cold-start).
-- For local development, run the MCP server from this repo (see step 5 above) and point `MCP_SERVER_URL` to `http://127.0.0.1:8080/sse`.
-- Check backend logs for SSE connection errors.
+- In `stdio` mode (default), the backend spawns `python -m goldenpi_mcp.server --transport stdio` automatically. Make sure `goldenpi-mcp` is installed (`pip install -r backend/requirements.txt`).
+- Check backend logs for subprocess errors. The most common cause is a missing `GOLDENPI_CLIENT_TOKEN` or an unreachable GoldenPi API.
+- To use a remote MCP server instead, set `MCP_SERVER_MODE=sse` and provide `MCP_SERVER_URL`.
 
 ### Render build fails with OpenAI error
 

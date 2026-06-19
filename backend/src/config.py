@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from pathlib import Path
 
-from pydantic import Field
+from pydantic import Field, field_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
@@ -45,9 +45,17 @@ class Settings(BaseSettings):
     )
 
     # MCP
+    mcp_server_mode: str = Field(
+        "stdio",
+        description="MCP transport mode: 'stdio' for local subprocess, 'sse' for remote SSE",
+    )
+    mcp_server_command: str = Field(
+        "python,-m,goldenpi-mcp.goldenpi_mcp.server,--transport,stdio",
+        description="Command + args to spawn the local MCP server (stdio mode), comma-separated",
+    )
     mcp_server_url: str = Field(
-        "https://goldenpi-mcp.onrender.com/sse",
-        description="MCP server SSE URL",
+        "https://goldenpi-mcp-server.com/sse",
+        description="MCP server SSE URL (used when mode=sse)",
     )
     mcp_connect_timeout: float = Field(30.0, description="MCP connection timeout")
     mcp_call_timeout: float = Field(60.0, description="MCP tool call timeout")
@@ -66,6 +74,22 @@ class Settings(BaseSettings):
 
     # Logging
     log_level: str = Field("INFO", description="Logging level: DEBUG, INFO, WARNING, ERROR")
+
+    @field_validator("mcp_server_mode")
+    @classmethod
+    def _validate_mcp_server_mode(cls, value: str) -> str:
+        value = value.lower().strip()
+        if value not in {"stdio", "sse"}:
+            raise ValueError("mcp_server_mode must be 'stdio' or 'sse'")
+        return value
+
+    @field_validator("mcp_server_command")
+    @classmethod
+    def _validate_mcp_server_command(cls, value: str) -> str:
+        parts = [part.strip() for part in value.split(",") if part.strip()]
+        if not parts:
+            raise ValueError("mcp_server_command must contain at least one command part")
+        return ",".join(parts)
 
 
 settings = Settings()
